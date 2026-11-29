@@ -2,12 +2,16 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVg@38.99.82.34:443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443 #%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.182:443 #%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@176.114.83.142:443?alpn=h2%2Chttp%2F1.1&encryption=none&security=tls&sni=ybihyeyqnhgremzvnh.fcloudservices.site&type=tcp&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@176.114.83.142:443?alpn=h2%2Chttp%2F1.1&encryption=none&security=tls&sni=ybihyeyqnhgremzvnh.fcloudservices.site&type=tcp&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@176.114.83.142:443?alpn=h2%2Chttp%2F1.1&encryption=none&security=tls&sni=ybihyeyqnhgremzvnh.fcloudservices.site&type=tcp&fp=random#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@176.114.83.142:443?alpn=h2%2Chttp%2F1.1&encryption=none&security=tls&sni=ybihyeyqnhgremzvnh.fcloudservices.site&type=tcp&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@176.114.83.142:443?security=tls&encryption=none&fp=firefox&type=tcp&sni=ybihyeyqnhgremzvnh.fcloudservices.site&alpn=h2,http/1.1#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://00000000-0000-0001-0000-000000000000@176.114.83.142:443?security=tls&fp=chrome&alpn=h2,http/1.1&sni=ybihyeyqnhgremzvnh.fcloudservices.site&type=tcp&headerType=none&path=/#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=ktbglppbcjbtwbwidu.fcloudservices.site&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=ktbglppbcjbtwbwidu.fcloudservices.site&fp=random#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=ktbglppbcjbtwbwidu.fcloudservices.site&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -98,7 +102,3 @@ vless://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.167:443?flow=xtls-rprx-v
 vless://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.167:443?flow=xtls-rprx-vision&security=tls&sni=171.22.183.167&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.167:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.167:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
-vless://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.167:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
-vless://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.167:443?security=tls&encryption=none&insecure=0&host=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=171.22.183.167#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
-vless://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.167:443?security=tls&flow=xtls-rprx-vision&fp=chrome&sni=171.22.183.167#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
-vless://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.167:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
