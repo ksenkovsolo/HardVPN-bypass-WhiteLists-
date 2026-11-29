@@ -1,12 +1,11 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 35
+# Количество: 33
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443 #%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?security=tls&sni=ktbglppbcjbtwbwidu.fcloudservices.site&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.183.11:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&spx=%252Fv%252F7zpcygyz3dulk&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?alpn=http%2F1.1&encryption=none&host=baza221.wba-pn.ru&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://711c018e-2692-4aa8-93f3-544d83fcd16c@152.53.127.214:443?encryption=none&type=tcp&security=reality&fp=chrome&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs&sni=www.cloudflare.com&sid=7a76f3c4b9dd&flow=xtls-rprx-vision#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@5.129.253.99:443?encryption=none&type=grpc&security=tls&sni=marigold.gerqix.online&fp=chrome&alpn=h2&serviceName=glush.de5.v1#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.1.44:443?encryption=none&type=xhttp&security=tls&sni=alderpond.moltex.click&fp=firefox&alpn=h2%2Chttp%2F1.1&path=%2Fapi%2Fde2%2Fsync&host=prairie.moltex.click&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -14,7 +13,6 @@ vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?encryption=none&t
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?encryption=none&type=ws&security=tls&sni=sienna.merlano.monster&fp=firefox&alpn=http%2F1.1&path=%2Fapi%2Fde4%2Fstream&host=sienna.merlano.monster#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?encryption=none&type=xhttp&security=tls&sni=copperplate.gerqix.online&fp=firefox&alpn=h2%2Chttp%2F1.1&path=%2Fapi%2Fde6%2Fsync&host=copperplate.gerqix.online&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@81.200.158.26:443?security=tls&fp=chrome&alpn=http/1.1&sni=bookcloth.merlano.monster&type=ws&headerType=none&host=foliose.merlano.monster&path=/api/de2/stream#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@copperleaf.gerqix.online:443?type=grpc&security=tls&fp=chrome&sni=copperleaf.gerqix.online&serviceName=glush.de4.v1&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@foliose.merlano.monster:443?&security=tls&fp=chrome&alpn=http/1.1&sni=bookcloth.merlano.monster&type=ws&headerType=none&host=foliose.merlano.monster&path=/api/de2/stream#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@woodgrain.filnex.baby:443?&security=tls&fp=firefox&alpn=http%2F1.1&sni=larchbank.elvano.website&type=ws&headerType=none&host=woodgrain.filnex.baby&path=%2Fapi%2Fde2%2Fstream#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7@8.220.198.29:443?flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4&sid=ad9e6079#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20TG%3A%20%40HardVpn_robot
