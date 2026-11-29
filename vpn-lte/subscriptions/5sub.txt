@@ -2,7 +2,6 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
-vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443/?type=ws&encryption=none&flow=&host=matrix.learnpodedu.com&path=%2F&security=tls&sni=matrix.learnpodedu.com&alpn=http%2F1.1&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=chrome&type=ws&host=matrix.learnpodedu.com&packetEncoding=xudp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=edge&type=ws&host=matrix.learnpodedu.com&packetEncoding=xudp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.98.0:443?alpn=http%2F1.1&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
@@ -98,6 +97,7 @@ vless://5c22376c-beb2-441d-a5b6-cc91e996af49@194.156.117.6:443?type=grpc&securit
 vless://5c22376c-beb2-441d-a5b6-cc91e996af49@194.156.117.6:443?type=grpc&security=tls&sni=v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com&mode=gun&serviceName=v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://5c22376c-beb2-441d-a5b6-cc91e996af49@194.156.117.6:443?type=grpc&security=tls&sni=v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com&mode=gun&serviceName=v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://5c22376c-beb2-441d-a5b6-cc91e996af49@194.156.117.6:443?type=grpc&security=tls&sni=v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com&mode=gun&serviceName=v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://5e0d3156-8a76-440c-961b-3902bf5d61fd@5.182.226.124:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://5e0d3156-8a76-440c-961b-3902bf5d61fd@5.182.226.124:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://5e0d3156-8a76-440c-961b-3902bf5d61fd@5.182.226.124:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://5e0d3156-8a76-440c-961b-3902bf5d61fd@5.182.226.124:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
