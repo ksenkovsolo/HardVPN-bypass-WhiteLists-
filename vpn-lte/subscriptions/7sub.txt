@@ -2,6 +2,8 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@bookend.filnex.baby:443?alpn=http%2F1.1&encryption=none&host=bookend.filnex.baby&path=%2Fapi%2Fde1%2Fstream&security=tls&sni=ferncrest.gerqix.online&type=ws&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@bookend.filnex.baby:443?alpn=http%2F1.1&encryption=none&host=bookend.filnex.baby&path=%2Fapi%2Fde1%2Fstream&security=tls&sni=ferncrest.gerqix.online&type=ws&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@bookend.filnex.baby:443?alpn=http%2F1.1&encryption=none&host=bookend.filnex.baby&path=%2Fapi%2Fde1%2Fstream&security=tls&sni=ferncrest.gerqix.online&type=ws&fp=random#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@bookend.filnex.baby:443?alpn=http%2F1.1&encryption=none&host=bookend.filnex.baby&path=%2Fapi%2Fde1%2Fstream&security=tls&sni=ferncrest.gerqix.online&type=ws&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@bookend.filnex.baby:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fde1%2Fstream&security=tls&sni=ferncrest.gerqix.online&type=ws&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -100,5 +102,3 @@ vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@mintleaf.moltex.click:443?alpn=http
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@mintleaf.moltex.click:443?host=mintleaf.moltex.click&path=%2Fapi%2Fde4%2Fstream&security=tls&sni=mintleaf.moltex.click&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@mintleaf.moltex.click:443?host=mintleaf.moltex.click&path=%2Fapi%2Fde4%2Fstream&security=tls&sni=mintleaf.moltex.click&type=ws&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@mintleaf.moltex.click:443?path=%2Fapi%2Fde4%2Fstream&security=tls&sni=mintleaf.moltex.click&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@mintleaf.moltex.click:443?path=%2Fapi%2Fde4%2Fstream&security=tls&sni=mintleaf.moltex.click&type=ws&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@mintleaf.moltex.click:443?path=%2Fapi%2Fde4%2Fstream&security=tls&sni=mintleaf.moltex.click&type=ws&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
