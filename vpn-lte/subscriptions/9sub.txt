@@ -2,8 +2,6 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
-vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@pebble.gerqix.online:443?security=tls&serviceName=glush.de2.v1&sni=windlass.gerqix.online&type=grpc&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@pebble.gerqix.online:443?security=tls&serviceName=glush.de2.v1&sni=windlass.gerqix.online&type=grpc&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@pebble.gerqix.online:443?security=tls&serviceName=glush.de2.v1&sni=windlass.gerqix.online&type=grpc&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@pebble.gerqix.online:443?security=tls&serviceName=glush.de2.v1&sni=windlass.gerqix.online&type=grpc&fp=random#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@pebble.gerqix.online:443?security=tls&serviceName=glush.de2.v1&sni=windlass.gerqix.online&type=grpc&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -102,3 +100,5 @@ vless://89f55644-6d2c-4e65-8cab-ff72f2d78746@193.124.94.153:443?encryption=none&
 vless://89f55644-6d2c-4e65-8cab-ff72f2d78746@193.124.94.153:443?encryption=none&flow=xtls-rprx-vision&pbk=lxTQST37knG1eCPA0UscdPHzTmSnMgito5r4o0vZils&security=reality&sid=4e9b7a1c5f3d2e68&sni=promo-digital.wb.ru&type=tcp&fp=edge#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://89f55644-6d2c-4e65-8cab-ff72f2d78746@193.124.94.153:443?encryption=none&flow=xtls-rprx-vision&pbk=lxTQST37knG1eCPA0UscdPHzTmSnMgito5r4o0vZils&security=reality&sid=4e9b7a1c5f3d2e68&sni=promo-digital.wb.ru&type=tcp&fp=ios#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://89f55644-6d2c-4e65-8cab-ff72f2d78746@193.124.94.153:443?encryption=none&flow=xtls-rprx-vision&pbk=lxTQST37knG1eCPA0UscdPHzTmSnMgito5r4o0vZils&security=reality&sid=4e9b7a1c5f3d2e68&sni=promo-digital.wb.ru&type=tcp&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://89f55644-6d2c-4e65-8cab-ff72f2d78746@194.87.242.41:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU&security=reality&sid=b0f839d2a5c7e146&sni=stream.selectus.ru&type=tcp#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%7C%20TG%3A%20%40HardVpn_robot
+vless://89f55644-6d2c-4e65-8cab-ff72f2d78746@194.87.242.41:443?encryption=none&flow=xtls-rprx-vision&pbk=ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU&security=reality&sid=b0f839d2a5c7e146&sni=stream.selectus.ru&type=tcp&fp=edge#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%7C%20TG%3A%20%40HardVpn_robot
