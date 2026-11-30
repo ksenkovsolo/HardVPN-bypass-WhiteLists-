@@ -2,6 +2,7 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@leviko-us4350.shopingggg.ir:443?&security=tls&fp=chrome&sni=freeceshi6.frii.site&type=ws&headerType=none&host=freeceshi6.frii.site&path=%2Fproxyip#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@leviko-us4350.shopingggg.ir:443?host=freeceshi6.frii.site&path=%2Fproxyip&security=tls&sni=freeceshi6.frii.site&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@leviko-us4350.shopingggg.ir:443?path=%2Fproxyip&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=freeceshi6.frii.site&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@leviko-us4350.shopingggg.ir:443?path=/proxyip&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=freeceshi6.frii.site&fp=chrome&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
@@ -101,4 +102,3 @@ vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.1.44:443?encryption=none&type
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?alpn=h2%2Chttp%2F1.1&encryption=none&host=copperplate.gerqix.online&mode=auto&path=%2Fapi%2Fde6%2Fsync&security=tls&sni=copperplate.gerqix.online&type=xhttp&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?alpn=h2%2Chttp%2F1.1&encryption=none&host=copperplate.gerqix.online&mode=auto&path=%2Fapi%2Fde6%2Fsync&security=tls&sni=copperplate.gerqix.online&type=xhttp&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?alpn=h2&encryption=none&security=tls&serviceName=glush.de5.v1&sni=cobblestone.merlano.monster&type=grpc&fp=random#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?alpn=h2&encryption=none&security=tls&serviceName=glush.de6.v1&sni=sandstone.gerqix.online&type=grpc&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot

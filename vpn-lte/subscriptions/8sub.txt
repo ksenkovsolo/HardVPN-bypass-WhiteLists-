@@ -2,6 +2,7 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@marigold.gerqix.online:443?alpn=h2&encryption=none&insecure=0&security=tls&serviceName=glush.de5.v1&sni=marigold.gerqix.online&type=grpc&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@marigold.gerqix.online:443?alpn=h2&encryption=none&insecure=0&security=tls&serviceName=glush.de5.v1&sni=marigold.gerqix.online&type=grpc&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@marigold.gerqix.online:443?alpn=h2&encryption=none&insecure=0&security=tls&serviceName=glush.de5.v1&sni=marigold.gerqix.online&type=grpc&fp=random#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@marigold.gerqix.online:443?alpn=h2&encryption=none&insecure=0&security=tls&serviceName=glush.de5.v1&sni=marigold.gerqix.online&type=grpc&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -101,4 +102,3 @@ vless://7ae9a2a1-c9ea-4863-958e-d16bd1bbdb10@150.251.113.105:8443?security=reali
 vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?&security=tls&fp=chrome&sni=orc.a56.me&type=ws&headerType=none&host=orc.a56.me&path=%2Fcdnws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://81d0613c-8ffe-4771-bc1a-0a04224e8fc0@168.113.254.32:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=sopelka.yandex-api.com&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://81d0613c-8ffe-4771-bc1a-0a04224e8fc0@87.239.111.51:443?flow=xtls-rprx-vision&security=reality&sni=jijka.belka.tv&fp=firefox&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&security=reality&sid=99d2b87fbd&sni=www.amd.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot

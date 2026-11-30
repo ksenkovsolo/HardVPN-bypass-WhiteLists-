@@ -2,6 +2,7 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?alpn=h2&encryption=none&security=tls&serviceName=glush.de6.v1&sni=sandstone.gerqix.online&type=grpc&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?alpn=http%2F1.1&encryption=none&host=mintleaf.moltex.click&path=%2Fapi%2Fde4%2Fstream&security=tls&sni=mintleaf.moltex.click&type=ws&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?alpn=http%2F1.1&encryption=none&host=mintleaf.moltex.click&path=%2Fapi%2Fde4%2Fstream&security=tls&sni=mintleaf.moltex.click&type=ws&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?alpn=http%2F1.1&encryption=none&host=mintleaf.moltex.click&path=%2Fapi%2Fde4%2Fstream&security=tls&sni=mintleaf.moltex.click&type=ws&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -101,4 +102,3 @@ vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@harbor.gerqix.online:443?encryption
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@harbor.gerqix.online:443?encryption=none&type=ws&security=tls&sni=moorhen.gerqix.online&fp=firefox&alpn=http%2F1.1&path=%2Fapi%2Fde1%2Fstream#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@harbor.gerqix.online:443?security=tls&fp=chrome&alpn=http/1.1&sni=moorhen.gerqix.online&type=ws&headerType=none&host=harbor.gerqix.online&path=/api/de1/stream#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@larkspur.gerqix.online:443?encryption=none&type=xhttp&security=tls&sni=paperbirch.merlano.monster&fp=firefox&alpn=h2&path=%2Fapi%2Fde1%2Fpreview%2F&host=paperbirch.merlano.monster&mode=packet-up#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@marigold.gerqix.online:443?alpn=h2&encryption=none&insecure=0&security=tls&serviceName=glush.de5.v1&sni=marigold.gerqix.online&type=grpc&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
