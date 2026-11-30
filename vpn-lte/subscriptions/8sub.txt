@@ -2,7 +2,6 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
-vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@mintleaf.moltex.click:443?path=%2Fapi%2Fde4%2Fstream&security=tls&sni=mintleaf.moltex.click&type=ws&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@mintleaf.moltex.click:443?path=%2Fapi%2Fde4%2Fstream&security=tls&sni=mintleaf.moltex.click&type=ws&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@mintleaf.moltex.click:443?path=%2Fapi%2Fde4%2Fstream&security=tls&sni=mintleaf.moltex.click&type=ws&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@mintleaf.moltex.click:443?path=%2Fapi%2Fde4%2Fstream&security=tls&sni=mintleaf.moltex.click&type=ws&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -102,3 +101,4 @@ vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@woodgrain.filnex.baby:443?host=wood
 vless://7933fe1d-c948-4bd5-87b7-b4ba530cf3c4@144.31.174.2:2083?encryption=none&fp=firefox&path=/vless-ws&security=tls&sni=onecloudstream.com&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://7ae9a2a1-c9ea-4863-958e-d16bd1bbdb10@150.251.113.105:8443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=d8d4ee24&sni=storage.yandexcloud.net#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://7ae9a2a1-c9ea-4863-958e-d16bd1bbdb10@150.251.113.105:8443?security=reality&flow=xtls-rprx-vision&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=d8d4ee24&sni=storage.yandexcloud.net&fp=ios#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
+vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?&security=tls&fp=chrome&sni=orc.a56.me&type=ws&headerType=none&host=orc.a56.me&path=%2Fcdnws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
