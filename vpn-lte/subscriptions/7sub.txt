@@ -2,6 +2,7 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@cobblestone.merlano.monster:443?encryption=none&type=grpc&security=tls&sni=cobblestone.merlano.monster&fp=firefox&alpn=h2&serviceName=glush.de5.v1#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@cobblestone.merlano.monster:443?security=tls&serviceName=glush.de5.v1&sni=cobblestone.merlano.monster&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@cobblestone.merlano.monster:443?security=tls&serviceName=glush.de5.v1&sni=cobblestone.merlano.monster&type=grpc&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@cobblestone.merlano.monster:443?security=tls&serviceName=glush.de5.v1&sni=cobblestone.merlano.monster&type=grpc&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -101,4 +102,3 @@ vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@riverside.elvano.website:443?alpn=h
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@riverside.elvano.website:443?encryption=none&type=xhttp&security=tls&sni=riverside.elvano.website&fp=chrome&alpn=h2,http/1.1&path=/api/de1/sync&host=riverside.elvano.website&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@riverside.elvano.website:443?encryption=none&type=xhttp&security=tls&sni=riverside.elvano.website&fp=firefox&alpn=h2%2Chttp/1.1&path=/api/de1/sync&host=riverside.elvano.website&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@sandstone.gerqix.online:443?alpn=h2&encryption=none&security=tls&serviceName=glush.de6.v1&sni=sandstone.gerqix.online&type=grpc&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@sandstone.gerqix.online:443?alpn=h2&encryption=none&security=tls&serviceName=glush.de6.v1&sni=sandstone.gerqix.online&type=grpc&fp=random#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
