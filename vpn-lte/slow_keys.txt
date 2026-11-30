@@ -1,7 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 1184
+# Количество: 1185
 ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@8.209.106.54:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.115.219:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.117.187:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
@@ -685,6 +685,7 @@ vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@woodgrain.filnex.baby:443?host=wood
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@woodgrain.filnex.baby:443?host=woodgrain.filnex.baby&path=%2Fapi%2Fde2%2Fstream&security=tls&sni=larchbank.elvano.website&type=ws&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@woodgrain.filnex.baby:443?host=woodgrain.filnex.baby&path=%2Fapi%2Fde2%2Fstream&security=tls&sni=larchbank.elvano.website&type=ws&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://7933fe1d-c948-4bd5-87b7-b4ba530cf3c4@144.31.174.2:2083?encryption=none&fp=firefox&path=/vless-ws&security=tls&sni=onecloudstream.com&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://7dd69047-047e-422e-a2ba-ed773c34fd1a@37.18.15.127:444?encryption=none&fp=firefox&mode=gun&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?&security=tls&fp=chrome&sni=orc.a56.me&type=ws&headerType=none&host=orc.a56.me&path=%2Fcdnws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&security=reality&sid=99d2b87fbd&sni=www.amd.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?security=reality&encryption=none&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&headerType=none&fp=chrome&spx=%2FM3krW2UmQnh59rW&type=tcp&flow=xtls-rprx-vision&sni=www.amd.com&sid=99d2b87fbd#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
