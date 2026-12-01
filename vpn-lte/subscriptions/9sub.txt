@@ -1,7 +1,10 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 33
+# Количество: 36
+vless://ee804ea4-f411-4707-bc06-87165c75e17a@212.41.8.191:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=8ixpAFsv9z1fGZwI0v1f7cCghzZ02Zx19nZNNSyhS3c&security=reality&sid=ec642685&sni=pl3.flcplonnectius.com&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://ee804ea4-f411-4707-bc06-87165c75e17a@212.41.8.191:443?flow=xtls-rprx-vision&security=reality&sni=pl3.flcplonnectius.com&fp=firefox&pbk=8ixpAFsv9z1fGZwI0v1f7cCghzZ02Zx19nZNNSyhS3c&sid=ec642685&encryption=none&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc@yd.2.hhhhh.eu.org:443?encryption=none&security=tls&type=ws&sni=ssj-wkg.pages.dev#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://f292f543-0e0c-4e36-9b38-970c50dac445@159.194.197.39:8443?encryption=none&security=tls&serviceName=v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com&sni=v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com&type=grpc&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://f292f543-0e0c-4e36-9b38-970c50dac445@159.194.197.39:8443?encryption=none&security=tls&serviceName=v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com&sni=v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com&type=grpc&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://f292f543-0e0c-4e36-9b38-970c50dac445@159.194.197.39:8443?encryption=none&security=tls&sni=v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com&fp=chrome&type=grpc&serviceName=v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
