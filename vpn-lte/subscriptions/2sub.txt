@@ -2,6 +2,7 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://767b6340-96dc-4aa0-8013-a8af7513d920@www.wto.org:8443?host=c7dabe95.proxy-978.pages.dev&path=%2F%3Fed%3D2560&security=tls&sni=c7dabe95.proxy-978.pages.dev&type=ws&fp=safari#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@194.87.45.118:443?security=reality&sni=3146e2t.es15.h1clayd.shop&fp=firefox&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&sid=3989d4c92a195470&encryption=none&type=tcp#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20TG%3A%20%40HardVpn_robot
 vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&security=reality&sid=896f52ba2cfca903&sni=www.cloudflare.com&type=raw#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://Fluffy_VPN-zKZUa4Ie@72.56.4.84:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Im1i3eUtm7uDxUOA0rNWef9bILxsBvK_ElfejZTpQW0&security=reality&sni=absolute-disaster.org&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -101,4 +102,3 @@ vless://02bec13d-8897-4d17-a383-cb5e34fd9a4f@foliose.merlano.monster:443?encrypt
 vless://02bec13d-8897-4d17-a383-cb5e34fd9a4f@prairie.moltex.click:443?alpn=h2%2Chttp%2F1.1&encryption=none&host=prairie.moltex.click&mode=auto&path=%2Fapi%2Fde2%2Fsync&security=tls&sni=alderpond.moltex.click&type=xhttp&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://02bec13d-8897-4d17-a383-cb5e34fd9a4f@prairie.moltex.click:443?alpn=h2%2Chttp%2F1.1&encryption=none&host=prairie.moltex.click&mode=auto&path=%2Fapi%2Fde2%2Fsync&security=tls&sni=alderpond.moltex.click&type=xhttp&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://02bec13d-8897-4d17-a383-cb5e34fd9a4f@prairie.moltex.click:443?alpn=h2%2Chttp%2F1.1&encryption=none&host=prairie.moltex.click&mode=auto&path=%2Fapi%2Fde2%2Fsync&security=tls&sni=alderpond.moltex.click&type=xhttp&fp=random#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://02bec13d-8897-4d17-a383-cb5e34fd9a4f@prairie.moltex.click:443?alpn=h2%2Chttp%2F1.1&encryption=none&host=prairie.moltex.click&mode=auto&path=%2Fapi%2Fde2%2Fsync&security=tls&sni=alderpond.moltex.click&type=xhttp&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot

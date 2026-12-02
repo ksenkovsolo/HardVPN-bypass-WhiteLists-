@@ -1,7 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 82
+# Количество: 83
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot
 vless://0b24ca31-6649-473d-8a87-1b067ad54c80@87.120.106.95:443?&security=reality&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&fp=firefox&sni=rss.worldoftanks.eu&type=xhttp#%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkiye%20%7C%20TG%3A%20%40HardVpn_robot
 vless://179864e8-f4ef-4b54-920b-f98c8908b18f@95.85.229.250:2083?encryption=none&type=grpc&security=reality&sni=login.vk.com&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&sid=58c5b3ee013bdc8f&fp=chrome&serviceName=grpc-health-check#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
@@ -51,6 +51,7 @@ vless://92720ee3-27b3-4204-ad2f-d5c8570a4404@104.21.209.174:443?alpn=http%2F1.1&
 vless://9548ef84-b54d-41dc-b17c-9da21d52ba82@212.233.90.78:443?flow=xtls-rprx-vision&headerType=none&host=birch-ledger.justext.space&path=%2F&pbk=FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ&security=reality&sid=2c6df23e&sni=birch-ledger.justext.space&type=tcp&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&security=reality&sid=896f52ba2cfca903&sni=www.cloudflare.com&type=raw#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://9c26c094-b48e-4be7-9c91-f960daace09a@45.145.56.245:443?encryption=none&fp=firefox&security=tls&sni=45.145.56.78&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@rlr150hle.it-node.552213.xyz:20000?type=tcp&security=reality&flow=xtls-rprx-vision&sni=docs.newsbank.com&fp=chrome&pbk=ZxiJPtxDoY0HSRIdacb904ZAbNQUyIkEujamOrbE6DU&sid=bf978d09#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20TG%3A%20%40HardVpn_robot
 vless://c9b4fb55-1634-436f-beb7-3b1db5b0131d@141.193.213.21:8443?headerType=none&host=free-server.techsonic.dev&path=%2Ffree-server.techsonic.dev&security=tls&sni=free-server.techsonic.dev&type=ws&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://c9b4fb55-1634-436f-beb7-3b1db5b0131d@ev.zoom.us:8443?host=free-server.techsonic.dev&path=%2Ffree-server.techsonic.dev&security=tls&sni=free-server.techsonic.dev&type=ws&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://c9b4fb55-1634-436f-beb7-3b1db5b0131d@ev.zoom.us:8443?host=free-server.techsonic.dev&path=%2Ffree-server.techsonic.dev&security=tls&sni=free-server.techsonic.dev&type=ws&fp=ios#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
