@@ -2,7 +2,6 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
-vless://7b102311-43fd-4e8f-877e-8090623c101d@8.219.155.125:443?&security=tls&fp=chrome&sni=vp10.pages.dev&type=ws&headerType=none&host=vp10.pages.dev&path=%2F#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TG%3A%20%40HardVpn_robot
 vless://7b102311-43fd-4e8f-877e-8090623c101d@8.219.155.125:443?encryption=none&security=tls&sni=vp10.pages.dev&fp=firefox&type=ws&host=vp10.pages.dev&path=%2F#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TG%3A%20%40HardVpn_robot
 vless://7b102311-43fd-4e8f-877e-8090623c101d@8.219.155.125:443?security=tls&sni=vp10.pages.dev&type=ws&headerType=none&host=vp10.pages.dev&path=%2F&fp=qq#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TG%3A%20%40HardVpn_robot
 vless://7b102311-43fd-4e8f-877e-8090623c101d@8.219.155.125:443?type=ws&path=%252F&host=vp10.pages.dev&security=tls&sni=vp10.pages.dev&fp=firefox#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TG%3A%20%40HardVpn_robot
@@ -53,6 +52,7 @@ vless://8344360f-0349-4784-a19f-33fd92e89389@sync.2ml.bid:443?encryption=none&in
 vless://8344360f-0349-4784-a19f-33fd92e89389@sync.2ml.bid:443?encryption=none&type=grpc&security=tls&sni=sync.2ml.bid&fp=chrome&alpn=h2%2Chttp%2F1.1&serviceName=v3-direct#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://85d2405d-7433-4536-82e3-d9aaab5330e5@ru.cutemedia.lol:22939?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=se-isp.bovpn.sbs&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&sid=4c9499e6fc251e0c&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://85efb161-05b3-4329-a061-4a9acf11cd0c@145.249.109.248:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4&security=reality&sid=29455a3a790acbd0&sni=mcsp.67resserv67.info&type=tcp#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20TG%3A%20%40HardVpn_robot
+vless://878b4d22-329f-4982-a476-c7673622dc06@177.1.202.131:443?encryption=none&fp=firefox&pbk=G2e-9PHTDqzYQexzrpEiXG5V6km7Q6uQt-pPa4zxWFc&security=reality&sid=baeab330869dab59&sni=nl.seizha.pro&type=xhttp#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://8798ee38-fd4f-406f-80ca-03791eb9338d@176.126.122.236:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&security=reality&sni=samoanews.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://881ae950-6a86-491e-aa90-7087d243637c@45.145.56.134:443?encryption=none&fp=firefox&security=tls&sni=de5.omgcloud.ru&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://881ae950-6a86-491e-aa90-7087d243637c@45.145.56.134:443?encryption=none&security=tls&sni=de5.omgcloud.ru&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot

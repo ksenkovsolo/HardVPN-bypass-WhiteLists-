@@ -2,7 +2,6 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
-vless://52a8e23c-cef6-4b12-a5c6-f25c48183307@homestead-walloping.sports-streams.org:443?encryption=none&host=repost.uz&mode=auto&path=%2F&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&security=reality&sni=repost.uz&type=xhttp&fp=safari#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20TG%3A%20%40HardVpn_robot
 vless://537dc81d-0f13-4531-b5fd-9b14e2fad806@homestead-walloping.sports-streams.org:443?encryption=none&host=melious.ai&mode=auto&path=%2F&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&security=reality&sni=melious.ai&type=xhttp&fp=edge#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20TG%3A%20%40HardVpn_robot
 vless://537dc81d-0f13-4531-b5fd-9b14e2fad806@homestead-walloping.sports-streams.org:443?encryption=none&host=melious.ai&mode=auto&path=%2F&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&security=reality&sni=melious.ai&type=xhttp&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20TG%3A%20%40HardVpn_robot
 vless://537dc81d-0f13-4531-b5fd-9b14e2fad806@homestead-walloping.sports-streams.org:443?encryption=none&host=melious.ai&mode=auto&path=%2F&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&security=reality&sni=melious.ai&type=xhttp&fp=ios#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20TG%3A%20%40HardVpn_robot
@@ -102,3 +101,4 @@ vless://7b102311-43fd-4e8f-877e-8090623c101d@156.224.76.205:443?type=ws&security
 vless://7b102311-43fd-4e8f-877e-8090623c101d@160.16.109.149:443?security=tls&type=ws&path=%2F&host=vp10.pages.dev&packetEncoding=xudp&sni=vp10.pages.dev&fp=firefox#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20TG%3A%20%40HardVpn_robot
 vless://7b102311-43fd-4e8f-877e-8090623c101d@160.16.109.149:443?type=ws&path=%252F&host=vp10.pages.dev&security=tls&sni=vp10.pages.dev&fp=firefox#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20TG%3A%20%40HardVpn_robot
 vless://7b102311-43fd-4e8f-877e-8090623c101d@38.190.210.250:443?encryption=none&security=tls&sni=vp10.pages.dev&fp=chrome&insecure=0&allowInsecure=0&type=ws&host=vp10.pages.dev&path=%2F#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
+vless://7b102311-43fd-4e8f-877e-8090623c101d@8.219.155.125:443?&security=tls&fp=chrome&sni=vp10.pages.dev&type=ws&headerType=none&host=vp10.pages.dev&path=%2F#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TG%3A%20%40HardVpn_robot
