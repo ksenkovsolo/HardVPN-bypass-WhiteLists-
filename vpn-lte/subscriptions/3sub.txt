@@ -2,6 +2,7 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://03fcc618-b93d-6796-6aed-8a38c975d581@91.199.84.134:443?host=kuruish.org&security=tls&sni=kuruish.org&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
 vless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=s2.frenchymyrsep.click&fp=chrome&security=reality&pbk=tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs&sid=b725584749527b07#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs&security=reality&sid=b725584749527b07&sni=s2.frenchymyrsep.click&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs&security=reality&sid=b725584749527b07&sni=s2.frenchymyrsep.click&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
@@ -101,4 +102,3 @@ vless://23b848b7-93e5-4d96-b36d-ed704912e5b7@5.34.178.120:443?Telegram=@Gozargah
 vless://23b848b7-93e5-4d96-b36d-ed704912e5b7@5.34.178.120:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw&security=reality&sid=e16bbf1a5bee2321&sni=www.cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@150.241.75.79:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&security=reality&sid=6ba85179e30d4fc2&sni=latvia-1.shared-download.vip&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@150.241.75.79:443?security=reality&encryption=none&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=latvia-1.shared-download.vip&sid=6ba85179e30d4fc2#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@latvia-1.shared-download.vip:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&security=reality&sid=6ba85179e30d4fc2&sni=latvia-1.shared-download.vip&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
