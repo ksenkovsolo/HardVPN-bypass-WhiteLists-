@@ -1,10 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 31
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@da5d47t.ch5.h1clayd.click:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=da5d47t.ch5.h1clayd.click&pbk=kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA&sid=72e12fcf01e0bd79&fp=firefox&headerType=none#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%7C%20TG%3A%20%40HardVpn_robot
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@f105c6t.nl3.h1clayd.click:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=0W7TWVR6xJo0L6EE3-I9njejoc_JUxw0QjhCLmAVLUU&sid=429ce6305735b969&sni=f105c6t.nl3.h1clayd.click#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson10.schoolpizorbz.xyz:443?flow=xtls-rprx-vision&fp=edge&pbk=IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA&security=reality&sid=c9899c71959d69e4&sni=lesson10.schoolpizorbz.xyz&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 28
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson10.schoolpizorbz.xyz:443?flow=xtls-rprx-vision&fp=ios&pbk=IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA&security=reality&sid=c9899c71959d69e4&sni=lesson10.schoolpizorbz.xyz&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson10.schoolpizorbz.xyz:443?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA&fp=chrome&type=tcp&sni=lesson10.schoolpizorbz.xyz&sid=c9899c71959d69e4#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson10.schoolpizorbz.xyz:443?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA&fp=firefox&type=tcp&sni=lesson10.schoolpizorbz.xyz&sid=c9899c71959d69e4#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
