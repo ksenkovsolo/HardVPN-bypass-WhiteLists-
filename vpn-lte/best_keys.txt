@@ -1,10 +1,12 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 20
+# Количество: 22
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVg@38.99.82.34:443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@176.108.245.73:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=pawuk.belka.tv&type=tcp&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200@201.51.11.65:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=absolute-disaster.org&fp=chrome&pbk=GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8&type=tcp&headerType=none&host=%2F#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://20122ba3-79d6-4bb4-8c48-b819555a0cc9@178.250.242.28:443?security=tls&sni=fz65tek1j0.newwl.pro&alpn=http%2F1.1&type=ws&host=fz65tek1j0.newwl.pro&path=%2Fclient%2Fmetrics%2F3c7fcbd243ee%2F&encryption=none&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://42b3f2f2-fe0e-55bb-a0fe-e4c37c3ed577@135.106.208.31:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=VgX9N3I4ELJA5PCSaEXwJMly3GprvfDWhNTAu5yfgm0&sid=c00d8a77&sni=max.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://774c9b17-929d-464a-bff6-08fa22cc5742@91.215.43.114:443?security=tls&sni=session.stream-stars.org&type=ws&headerType=none&host=session.stream-stars.org&path=%2Fgateway%2Fv1%2Fws%2F791f9a4d19f715c2ffaedfbaf99d88bd&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://774c9b17-929d-464a-bff6-08fa22cc5742@91.215.43.114:443?security=tls&sni=session.stream-stars.org&type=ws&headerType=none&host=session.stream-stars.org&path=%2Fgateway%2Fv1%2Fws%2F791f9a4d19f715c2ffaedfbaf99d88bd&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://8344360f-0349-4784-a19f-33fd92e89389@104.19.28.32:443?encryption=none&mode=gun&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=safari#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
