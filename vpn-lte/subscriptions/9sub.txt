@@ -1,7 +1,8 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 47
+# Количество: 48
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?security=reality&encryption=none&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=f309e0t.fi24.h1clayd.shop&sid=6fddab1e1e358290#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@79.137.207.36:443?encryption=none&fp=firefox&pbk=kGlpQIMjtHkUMv1D1uTNrupwZaPphFWMthH_jdlR3SQ&security=reality&serviceName=08d7df2d29ab&sid=203d76e52ac3e4d8&sni=ac08d6g.nl12.h1clayd.click&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@79.137.207.36:443?encryption=none&pbk=kGlpQIMjtHkUMv1D1uTNrupwZaPphFWMthH_jdlR3SQ&security=reality&serviceName=08d7df2d29ab&sid=203d76e52ac3e4d8&sni=ac08d6g.nl12.h1clayd.click&type=grpc&fp=ios#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@79.137.207.36:443?encryption=none&pbk=kGlpQIMjtHkUMv1D1uTNrupwZaPphFWMthH_jdlR3SQ&security=reality&serviceName=08d7df2d29ab&sid=203d76e52ac3e4d8&sni=ac08d6g.nl12.h1clayd.click&type=grpc&fp=random#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
