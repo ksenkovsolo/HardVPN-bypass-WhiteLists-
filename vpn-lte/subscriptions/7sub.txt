@@ -1,7 +1,9 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 11
+# Количество: 13
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@46.29.251.47:443?&security=reality&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&fp=safari&sni=a8083et.de21.nodegate.club&type=tcp&headerType=none&host=a8083et.de21.nodegate.club&path=%2F#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@46.29.251.47:443?encryption=none&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&security=reality&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club&type=tcp&fp=safari#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@46.29.251.47:443?security=reality&sni=a8083et.de21.nodegate.club&fp=firefox&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&encryption=none&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@4b7159t.ch3.nodegate.club:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=4b7159t.ch3.nodegate.club&fp=firefox&security=reality&pbk=KwC9qmUkhXgSSBXAYMVKl84PTqr5HwLXwT91KJM8mR4&sid=2c2219a4915ce0b8#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@6484e3g.ch3.nodegate.club:443?type=grpc&security=reality&fp=firefox&pbk=KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI&sid=f385d1e19e771e35&sni=6484e3g.ch3.nodegate.club&serviceName=fbc9077ac9ef#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
