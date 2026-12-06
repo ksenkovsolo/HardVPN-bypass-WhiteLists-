@@ -1,9 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 35
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=s3.plumstatic.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=s3.plumstatic.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 33
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@static.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=static.plumstatic.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ec7b8366-7003-4363-802a-9a08494ffc40@dddd.044444444.xyz:443?type=xhttp&security=tls&fp=chrome&sni=dddd.044444444.xyz&path=/puYU12DyuzVYKBoomq&host=dddd.044444444.xyz&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ec7b8366-7003-4363-802a-9a08494ffc40@dddddd.044444444.xyz:443?type=xhttp&security=tls&fp=chrome&sni=dddddd.044444444.xyz&path=/puYU12DyuzVYKBoomq&host=dddddd.044444444.xyz&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
