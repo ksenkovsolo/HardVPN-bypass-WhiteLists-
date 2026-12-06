@@ -2,6 +2,7 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=ktbglppbcjbtwbwidu.fcloudservices.site&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=ktbglppbcjbtwbwidu.fcloudservices.site&fp=random#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=ktbglppbcjbtwbwidu.fcloudservices.site&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?headerType=none&path=%2F&security=tls&sni=ktbglppbcjbtwbwidu.fcloudservices.site&type=tcp&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -101,4 +102,3 @@ vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@85.117.240.159:443?security=reality
 vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@201.58.139.197:443?encryption=none&fp=firefox&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&security=reality&sid=3c32e1d148f1b29c&sni=8d3887t.nl25.h1clayd.shop&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443/?type=tcp&encryption=none&flow=&sni=8d3887t.nl25.h1clayd.shop&security=reality&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?&security=reality&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&fp=firefox&sni=8d3887t.nl25.h1clayd.shop&type=tcp&headerType=none&host=8d3887t.nl25.h1clayd.shop&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?encryption=none&security=reality&sni=8d3887t.nl25.h1clayd.shop&fp=firefox&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot

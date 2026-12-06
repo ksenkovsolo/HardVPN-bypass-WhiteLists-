@@ -1,7 +1,9 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 81
+# Количество: 83
+vless://d9ce74bb-c0da-4865-80d3-32fedb7e2829@45.135.235.255:443?encryption=none&fp=firefox&host=worker3.mepepek404.workers.dev&path=/NxEvrDKOG7eWhZ20&security=tls&sni=worker3.mepepek404.workers.dev&type=ws#%F0%9F%87%A7%F0%9F%87%BF%20Belize%20%7C%20TG%3A%20%40HardVpn_robot
+vless://dd2525ab-e5b7-58c4-a9b4-511100000001@104.21.54.6:443?security=tls&sni=xtdp.akaram-5624-cba.workers.dev&type=ws&host=xtdp.akaram-5624-cba.workers.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://e2ea4e27-3497-4174-a085-734d6473f2f2@91.92.49.233:443?encryption=none&security=reality&sni=waw.projectcube.tech&pbk=ClG6fvriBTK8donGsTlKusJ0dwRCgVDDTAGzAtZzJDY&sid=0194fcff4c551692&fp=firefox&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=deepl.com&fp=qq&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&sid=15affa0af66dfc79&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&encryption=none&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&host=/%3&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
