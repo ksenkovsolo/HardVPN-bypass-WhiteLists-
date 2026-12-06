@@ -1,8 +1,17 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 36
-vless://ec613575-5972-41c9-a50f-9577bcd96ce3@104.21.62.185:443?security=tls&type=xhttp&path=/NgInAz8EvgxBHueA9ne8tqLzLX&host=bb.1111-08.ccwu.cc&packetEncoding=none&alpn=http/1.1&sni=bb.1111-08.ccwu.cc&fp=android&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 45
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@blob.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=blob.plumstatic.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@content.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=content.plumstatic.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@data.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=data.plumstatic.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@dl.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=dl.plumstatic.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files2.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=files2.plumstatic.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=files2.plumstatic.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@img2.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=img2.plumstatic.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@pics.plumstatic.com:443?type=xhttp&path=%2Fxh&host=pics.plumstatic.com&mode=auto&security=tls&sni=pics.plumstatic.com&fp=chrome&alpn=h2#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=s3.plumstatic.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@static.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=static.plumstatic.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ec7b8366-7003-4363-802a-9a08494ffc40@dddd.044444444.xyz:443?type=xhttp&security=tls&fp=chrome&sni=dddd.044444444.xyz&path=/puYU12DyuzVYKBoomq&host=dddd.044444444.xyz&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ec7b8366-7003-4363-802a-9a08494ffc40@dddddd.044444444.xyz:443?type=xhttp&security=tls&fp=chrome&sni=dddddd.044444444.xyz&path=/puYU12DyuzVYKBoomq&host=dddddd.044444444.xyz&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ec7b8366-7003-4363-802a-9a08494ffc40@f.02o.ccwu.cc:443?encryption=none&security=tls&sni=f.02o.ccwu.cc&fp=chrome&alpn=h2&type=xhttp&host=f.02o.ccwu.cc&path=%2FBVWRU7lOr7NKhiOBSVT4CB1STf&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
