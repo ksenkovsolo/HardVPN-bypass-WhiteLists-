@@ -1,11 +1,12 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 24
+# Количество: 25
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.125:443?&security=reality&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&fp=chrome&sni=55661dt.nl9.hopnode.icu&type=tcp&headerType=none&host=55661dt.nl9.hopnode.icu&path=/#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://26843758-24de-4f76-b5d0-624038e353c4@71b840t.de7.h1clayd.click:443?security=reality&encryption=none&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&host=%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F&headerType=none&fp=firefox&type=tcp&sni=71b840t.de7.h1clayd.click&sid=e572b6579ea525d4#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://26843758-24de-4f76-b5d0-624038e353c4@71b840t.de7.h1clayd.click:443?security=reality&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de7.h1clayd.click&type=tcp&headerType=none&host=71b840t.de7.h1clayd.click&path=%2F&fp=qq#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://2e52995e-daf9-55cf-8040-117616f60ef5@8.6.112.0:443?&security=tls&sni=pl1.v2less.site&type=ws&headerType=none&host=pl1.v2less.site&path=%2Fvless#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://3efb8794-e226-4e87-a3df-0eddf5f5b17d@cloudzy.tvbs747.eu.cc:443?fp=firefox&host=cloudzy.tvbs747.eu.cc&path=%2Fvless&security=tls&sni=cloudzy.tvbs747.eu.cc&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://41b8b7e5-17bc-496e-a725-125545bb2c57@209.50.50.174:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SetkHCEuwTCJLii9zJ4K_wz2Oe8ut4au8Czm5y_xt18&security=reality&sid=12&sni=www.microsoft.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://43948542-5c01-4fc3-bf42-e339e9ca3fbe@2.27.27.33:443?security=reality&encryption=none&pbk=B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E&type=xhttp&sni=pimg.mycdn.me#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20TG%3A%20%40HardVpn_robot
