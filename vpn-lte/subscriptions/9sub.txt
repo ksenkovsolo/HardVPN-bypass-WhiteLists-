@@ -1,10 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 43
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.86.158.161:443?fp=edge&pbk=zdSHdLFPJY5Q7VRu0oKW_EOF0vZdF5h1DwE1WuLvRng&security=reality&serviceName=70cb2491eae5&sid=b6bad1d8c4bb927c&sni=3b7aa1g.de15.hopnode.icu&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.86.158.161:443?fp=firefox&pbk=zdSHdLFPJY5Q7VRu0oKW_EOF0vZdF5h1DwE1WuLvRng&security=reality&serviceName=70cb2491eae5&sid=b6bad1d8c4bb927c&sni=3b7aa1g.de15.hopnode.icu&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.86.158.161:443?fp=ios&pbk=zdSHdLFPJY5Q7VRu0oKW_EOF0vZdF5h1DwE1WuLvRng&security=reality&serviceName=70cb2491eae5&sid=b6bad1d8c4bb927c&sni=3b7aa1g.de15.hopnode.icu&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 40
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.86.158.161:443?fp=safari&pbk=zdSHdLFPJY5Q7VRu0oKW_EOF0vZdF5h1DwE1WuLvRng&security=reality&serviceName=70cb2491eae5&sid=b6bad1d8c4bb927c&sni=3b7aa1g.de15.hopnode.icu&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.88.176.232:443?encryption=none&type=xhttp&security=tls&sni=82-148-241-244.sslip.io&alpn=h2&fp=chrome&path=/xh&host=82-148-241-244.sslip.io&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.9.120.46:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ&security=reality&sid=f29a40c384d08fe7&sni=805c0et.il1.safetunn.shop&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
