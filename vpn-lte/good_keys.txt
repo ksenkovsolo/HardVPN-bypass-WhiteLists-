@@ -1,9 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 8
-vless://3efb8794-e226-4e87-a3df-0eddf5f5b17d@cloudzy.tvbs747.eu.cc:443?fp=safari&host=cloudzy.tvbs747.eu.cc&path=%2Fvless&security=tls&sni=cloudzy.tvbs747.eu.cc&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://4b7f39c2-9d94-4fe2-aa11-127eaa15f04f@194.67.120.41:443?security=reality&encryption=none&pbk=5ygCWXb78QD_GC07Ena8p0coHAaVSHasncE8v5bCG0U&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=max.ru&sid=aeecbe07#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 6
 vless://53cac51e-8a48-000e-beaa-8df72526cee4@88.216.72.174:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4&sid=1c5869a95671bcb0&sni=se-sto1.connect.accessboy.com#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
 vless://f83188ee-b78d-4a79-8345-692832b9dfc9@1d26beg.fi20.hopnode.icu:443?encryption=none&fp=firefox&mode=gun&pbk=TGOmiUnget78dwEpYneFUHdGj99FAyPK4HRnD_Pern4&security=reality&serviceName=61545b06ab79&sid=18dbafd9c9c8a645&sni=1d26beg.fi20.hopnode.icu&type=grpc#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.9.120.46:443?flow=xtls-rprx-vision&fp=ios&pbk=_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ&security=reality&sid=f29a40c384d08fe7&sni=805c0et.il1.safetunn.shop#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
