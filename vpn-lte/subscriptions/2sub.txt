@@ -2,6 +2,8 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 73
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%20%7C%20TG%3A%20%40HardVpn_robot
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=pages-q2dd.sagereef.org&type=grpc#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%20%7C%20TG%3A%20%40HardVpn_robot
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?security=tls&serviceName=mobile.api.Event&sni=pages-q2dd.sagereef.org&type=grpc#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%20%7C%20TG%3A%20%40HardVpn_robot
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -73,5 +75,3 @@ vless://ebaf39ae-45e8-445e-ac5e-c563792486f8@in9.corgicached.com:2095?encryption
 vless://ebaf39ae-45e8-445e-ac5e-c563792486f8@in9.corgicached.com:2095?flow=xtls-rprx-vision&fp=firefox&pbk=5BNeFgWttb0E-m_GyTLlzhs_m9dG4mcHO4AkIH-siAY&security=reality&sid=ee0a56b36e7012c1&sni=ro1.corgi-community.com&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ee1075f8-9e83-45d5-969d-8fd7c122d4af@oracle.585456.xyz:443?security=tls&type=ws&path=%2Foracle-ws&host=oracle.585456.xyz&sni=oracle.585456.xyz&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@2.27.12.161:8443?security=reality&sni=www.bing.com&type=grpc&serviceName=opentun-grpc&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&sid=be7988e8#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
-vless://fb57976e-6bdf-4382-a0d7-8da0aa2c2d0f@uk.menzyla.ru:443?encryption=none&fp=firefox&pbk=HQZtEaAIlF-frbPcDo6tB4nZCbO4qBf2hOI89B65UEM&security=reality&sid=dfed98d880ed9d00&sni=uk.filezix.com&spx=%2FvnqpOewlf3sTx4K&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot
-vless://fb57976e-6bdf-4382-a0d7-8da0aa2c2d0f@uk.menzyla.ru:443?fp=firefox&pbk=HQZtEaAIlF-frbPcDo6tB4nZCbO4qBf2hOI89B65UEM&security=reality&sid=dfed98d880ed9d00&sni=uk.filezix.com&spx=%2FvnqpOewlf3sTx4K&type=raw#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot

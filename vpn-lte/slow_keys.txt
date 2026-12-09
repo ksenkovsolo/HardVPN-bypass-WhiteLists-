@@ -1,7 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 165
+# Количество: 164
 ss://2022-blake3-chacha20-poly1305:8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=@8.209.81.101:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@8.209.110.244:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@8.209.67.81:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
@@ -10,6 +10,7 @@ vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?encryption=none&h
 vless://06285b43-b428-4512-9e49-715154406d4a@144.31.150.19:443?flow=xtls-rprx-vision&security=reality&sni=fi-outgress.cdn.msemse.ru&fp=firefox&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&sid=56cf3d9448b626bf#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://06285b43-b428-4512-9e49-715154406d4a@151.236.114.138:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=cdn.tvzvezda.ru&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://06285b43-b428-4512-9e49-715154406d4a@45.137.201.170:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4&sid=165392389d994467&sni=bl2-mwscloud.msemse.ru#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%7C%20TG%3A%20%40HardVpn_robot
+vless://06285b43-b428-4512-9e49-715154406d4a@45.141.119.148:443?flow=xtls-rprx-vision&security=reality&sni=swi-mws.msemse.ru&fp=firefox&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&sid=eb13cdb2a5bce514#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://06285b43-b428-4512-9e49-715154406d4a@45.8.93.75:443?flow=xtls-rprx-vision&security=reality&sni=st2-sitestorage.msemse.ru&fp=firefox&pbk=IRp5J4564KstKDoI5KET9R_W9FZmobaW2wn4koEgJW4&sid=6f436f54dd74608f#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
 vless://06285b43-b428-4512-9e49-715154406d4a@45.8.93.80:443?flow=xtls-rprx-vision&security=reality&sni=st2-sitestorage.msemse.ru&fp=firefox&pbk=IRp5J4564KstKDoI5KET9R_W9FZmobaW2wn4koEgJW4&sid=6f436f54dd74608f&encryption=none&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
 vless://06285b43-b428-4512-9e49-715154406d4a@82.22.41.62:443?flow=xtls-rprx-vision&security=reality&sni=usher.ttvnw.net&fp=firefox&pbk=HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM&sid=db6c5ea1b87e1f59#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
@@ -165,5 +166,3 @@ vless://ebaf39ae-45e8-445e-ac5e-c563792486f8@in9.corgicached.com:2095?encryption
 vless://ebaf39ae-45e8-445e-ac5e-c563792486f8@in9.corgicached.com:2095?flow=xtls-rprx-vision&fp=firefox&pbk=5BNeFgWttb0E-m_GyTLlzhs_m9dG4mcHO4AkIH-siAY&security=reality&sid=ee0a56b36e7012c1&sni=ro1.corgi-community.com&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ee1075f8-9e83-45d5-969d-8fd7c122d4af@oracle.585456.xyz:443?security=tls&type=ws&path=%2Foracle-ws&host=oracle.585456.xyz&sni=oracle.585456.xyz&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@2.27.12.161:8443?security=reality&sni=www.bing.com&type=grpc&serviceName=opentun-grpc&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&sid=be7988e8#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
-vless://fb57976e-6bdf-4382-a0d7-8da0aa2c2d0f@uk.menzyla.ru:443?encryption=none&fp=firefox&pbk=HQZtEaAIlF-frbPcDo6tB4nZCbO4qBf2hOI89B65UEM&security=reality&sid=dfed98d880ed9d00&sni=uk.filezix.com&spx=%2FvnqpOewlf3sTx4K&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot
-vless://fb57976e-6bdf-4382-a0d7-8da0aa2c2d0f@uk.menzyla.ru:443?fp=firefox&pbk=HQZtEaAIlF-frbPcDo6tB4nZCbO4qBf2hOI89B65UEM&security=reality&sid=dfed98d880ed9d00&sni=uk.filezix.com&spx=%2FvnqpOewlf3sTx4K&type=raw#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot
