@@ -1,10 +1,6 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 6
-vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@217.199.252.41:443?encryption=none&flow=xtls-rprx-vision&pbk=uhcRwQcGh05zciiwy1ztguXPDYpoulyjTlq3zlJbE0Y&security=reality&sid=db45c4b584b4c3d8&sni=folio245.illustrates.help&spx=%2F&type=tcp&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://51347a1c-57e3-44b6-932a-e6553a0b2d7c@87.239.104.176:13443?flow=xtls-rprx-vision&security=reality&sni=87.239.104.176&pbk=ESA_22JlFbpn_O5KNfnBypvcm73ZXpIj7wCqt2f86Fg&sid=9a352ffdf73da293&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://5788c099-b46c-470b-b984-11a31a67ac64@168.113.143.89:443?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=oKG1EhkfIvBM6xLEk7ck51ZbjvUKDR22RNjTJR_7sTU&security=reality&sid=46da9a2868751b85&sni=rowan.gaznw.my&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@188.255.156.218:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-nwz76h.pages.dev&type=ws&headerType=none&host=senflarelink-node-nwz76h.pages.dev&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://ebaf39ae-45e8-445e-ac5e-c563792486f8@109.69.17.23:2095?flow=xtls-rprx-vision&security=reality&sni=ro1.corgi-community.com&fp=firefox&pbk=5BNeFgWttb0E-m_GyTLlzhs_m9dG4mcHO4AkIH-siAY&sid=ee0a56b36e7012c1#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://ebaf39ae-45e8-445e-ac5e-c563792486f8@in9.corgicached.com:2095?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=5BNeFgWttb0E-m_GyTLlzhs_m9dG4mcHO4AkIH-siAY&security=reality&sid=ee0a56b36e7012c1&sni=ro1.corgi-community.com&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 2
+vless://06285b43-b428-4512-9e49-715154406d4a@151.236.114.138:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=cdn.tvzvezda.ru&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?flow=xtls-rprx-vision&fp=chrome&host=www.cloudflare.com&path=/&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&security=reality&sid=446efed1ff571486&sni=www.cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
