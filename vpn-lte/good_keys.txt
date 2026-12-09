@@ -1,7 +1,5 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 3
+# Количество: 1
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.131.15:443?flow=xtls-rprx-vision&security=reality&sni=by1.nfnpx.online&fp=firefox&pbk=jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8&sid=9169314a19131b2f&encryption=none&type=tcp#%F0%9F%87%A7%F0%9F%87%BE%20Belarus%20%7C%20TG%3A%20%40HardVpn_robot
-vless://db8494dd-389e-4bda-985a-14f79ccabe79@147.45.48.4:8457?type=raw&security=reality&flow=xtls-rprx-vision&fp=qq&pbk=U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw&sni=browser.yandex.com#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vmess://eyJ2IjoiMiIsInBzIjoi8J-HuvCfh7ggVW5pdGVkIFN0YXRlcyB8IFRHOiBASGFyZFZwbl9yb2JvdCIsImFkZCI6IjE0MS4xOTMuMjEzLjIwIiwicG9ydCI6Ijg0NDMiLCJpZCI6ImJkNjdmY2QyLWVjMzQtNDBhNi1hYWM2LTY3NzMxZjJkNzAxMSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiJtYXRyaXgucGhvbmljc2luZGlhLm1vYmkiLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6Im1hdHJpeC5waG9uaWNzaW5kaWEubW9iaSIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiMCJ9
