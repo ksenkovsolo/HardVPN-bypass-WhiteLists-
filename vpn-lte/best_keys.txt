@@ -1,10 +1,9 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 6
+# Количество: 5
 vless://5209dc4c-3e94-4f86-9275-96e0dc89ab3e@de-new.datanode-internal.net:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=r6lN34m1nN-xQZ458j5NPD5xJ3_QBF2bGzY4KJEo4ic&security=reality&sid=abbcd128&sni=openwrt.lan&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@3mcfn.67resserv67.info:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=cJxVAXEwGJq2WGMgSYzVXxBtHO6iPvl9fAfTP2869Sg&security=reality&sid=29455a3a790acbd0&sni=3mcfn.67resserv67.info&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://6229b53d-7e13-43ed-bf31-b81d6191f0db@95.163.251.97:443?security=tls&sni=node227.rushtaxi.ru&alpn=h2%2Chttp%2F1.1&type=grpc&serviceName=grpc&mode=gun&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://6229b53d-7e13-43ed-bf31-b81d6191f0db@95.163.251.97:443?security=tls&sni=node227.rushtaxi.ru&alpn=h2%2Chttp%2F1.1&type=grpc&serviceName=grpc&mode=gun&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://a816c16c-e49c-4504-b57c-8b984ba79c65@203.227.191.97:443?flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w&sid=48a23b8e56c6a285#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20TG%3A%20%40HardVpn_robot
 vless://db8494dd-389e-4bda-985a-14f79ccabe79@147.45.48.4:8457?type=raw&security=reality&flow=xtls-rprx-vision&fp=qq&pbk=U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw&sni=browser.yandex.com#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
