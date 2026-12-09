@@ -1,6 +1,8 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 2
+# Количество: 4
 vless://06285b43-b428-4512-9e49-715154406d4a@swi-mws.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&security=reality&sid=eb13cdb2a5bce514&sni=swi-mws.msemse.ru&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.4.91:443?flow=xtls-rprx-vision&security=reality&sni=pl2.nfnpx.online&fp=firefox&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503&encryption=none&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://be58f7a0-f4a0-4f7f-9fda-9143f1e84462@178.214.108.51:443?flow=xtls-rprx-vision&security=reality&sni=53491.marovellia.xyz&fp=firefox&pbk=ax8KyOYnJhr4l_-VXcETx2gCcqSG4cMsYwLr15Pd5T4&sid=70b34b71#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
+vless://db8494dd-389e-4bda-985a-14f79ccabe79@147.45.48.4:8457?security=reality&flow=xtls-rprx-vision&fp=qq&pbk=U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw&sni=browser.yandex.com#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
