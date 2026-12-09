@@ -1,4 +1,10 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 0
+# Количество: 6
+vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@202.61.246.28:443?security=reality&encryption=none&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=d7f53772804d2cd0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@202.61.246.28:443?security=reality&encryption=none&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=d7f53772804d2cd0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@de1.0a0.uk:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&sid=d7f53772804d2cd0&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@de1.0a0.uk:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&sid=d7f53772804d2cd0&type=tcp&headerType=none&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@de1.0a0.uk:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&sid=d7f53772804d2cd0&type=tcp&headerType=none&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@de1.0a0.uk:443?security=reality&encryption=none&fm=https://t.me/ShadowFlux2&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&host=BIA_TELEGRAM?=@ShadowFlux2---@ShadowFlux2---@ShadowFlux2---@ShadowFlux2---@ShadowFlux2&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=d7f53772804d2cd0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
