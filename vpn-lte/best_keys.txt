@@ -1,7 +1,10 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 3
+# Количество: 6
 vless://db8494dd-389e-4bda-985a-14f79ccabe79@147.45.48.4:8457?security=reality&flow=xtls-rprx-vision&fp=qq&pbk=U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw&sni=browser.yandex.com#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://db8494dd-389e-4bda-985a-14f79ccabe79@147.45.48.4:8457?type=raw&security=reality&flow=xtls-rprx-vision&fp=qq&pbk=U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw&sni=browser.yandex.com#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://fceb3200-2516-47d2-8e28-d04ecde9427a@104.17.177.160:8443?security=tls&type=ws&path=%2Ffp%3Dchrome&host=edge-fef90023.pages.dev&packetEncoding=xudp&sni=edge-fef90023.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://fc60147e-76b8-4bc5-b691-90b2da79e3d2@104.17.3.81:443?type=ws&security=tls&encryption=none&sni=nautica-cff.kloningstrife002.workers.dev&fp=chrome&path=%2F178.128.80.43-443&host=nautica-cff.kloningstrife002.workers.dev#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://fc60147e-76b8-4bc5-b691-90b2da79e3d2@104.17.3.81:443?type=ws&security=tls&encryption=none&sni=nautica-cff.kloningstrife002.workers.dev&fp=chrome&path=%2F213.35.107.73-443&host=nautica-cff.kloningstrife002.workers.dev#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://fc60147e-76b8-4bc5-b691-90b2da79e3d2@104.17.3.81:443?type=ws&security=tls&encryption=none&sni=nautica-cff.kloningstrife002.workers.dev&fp=chrome&path=%2F45.32.100.46-13802&host=nautica-cff.kloningstrife002.workers.dev#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://fc60147e-76b8-4bc5-b691-90b2da79e3d2@104.17.3.81:443?type=ws&security=tls&encryption=none&sni=nautica-cff.kloningstrife002.workers.dev&fp=chrome&path=%2F45.76.183.217-49292&host=nautica-cff.kloningstrife002.workers.dev#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
