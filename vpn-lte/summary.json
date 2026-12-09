@@ -1,13 +1,13 @@
 {
   "stage_seconds": {
     "fetch": 0.0,
-    "dedup": 168.1,
-    "whitelist": 294.37,
-    "test": 1383.69,
-    "build_publish": 4.35
+    "dedup": 148.73,
+    "whitelist": 292.57,
+    "test": 944.56,
+    "build_publish": 0.47
   },
-  "started_at": "2026-12-09 08:46:40",
-  "elapsed_seconds": 1850.5,
+  "started_at": "2026-12-09 09:17:39",
+  "elapsed_seconds": 1386.3,
   "sources_total": 95,
   "source_refresh_reused": true,
   "sources_ok": 0,
@@ -17,27 +17,27 @@
   "keys_raw_total": 0,
   "keys_from_unchanged_sources": 0,
   "keys_rechecked": 256,
-  "keys_cached": 2629,
+  "keys_cached": 2719,
   "keys_unique_valid": 433215,
   "keys_duplicates": 3092076,
   "keys_invalid": 140183,
   "keys_insecure": 912344,
   "keys_unsupported": 0,
-  "keys_whitelist_allowed": 169475,
-  "keys_whitelist_rejected": 263740,
+  "keys_whitelist_allowed": 169570,
+  "keys_whitelist_rejected": 263645,
   "tested_best": 6,
   "tested_good": 3,
-  "tested_unchecked": 38,
-  "keys_pending": 166590,
-  "tested_slow": 87,
-  "tested_bad": 2751,
-  "publish_total": 96,
+  "tested_unchecked": 33,
+  "keys_pending": 166595,
+  "tested_slow": 86,
+  "tested_bad": 2847,
+  "publish_total": 95,
   "subscription_files": 1,
   "files": {
-    "WHITELIST-ALL.txt": 96,
+    "WHITELIST-ALL.txt": 95,
     "good_keys.txt": 3,
     "best_keys.txt": 6,
-    "slow_keys.txt": 87,
-    "subscriptions/1sub.txt": 96
+    "slow_keys.txt": 86,
+    "subscriptions/1sub.txt": 95
   }
 }

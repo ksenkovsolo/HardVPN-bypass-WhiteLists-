@@ -1,7 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 96
+# Количество: 95
 vless://db8494dd-389e-4bda-985a-14f79ccabe79@147.45.48.4:8457?security=reality&flow=xtls-rprx-vision&fp=qq&pbk=U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw&sni=browser.yandex.com#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://db8494dd-389e-4bda-985a-14f79ccabe79@147.45.48.4:8457?type=raw&security=reality&flow=xtls-rprx-vision&fp=qq&pbk=U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw&sni=browser.yandex.com#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://fc60147e-76b8-4bc5-b691-90b2da79e3d2@104.17.3.81:443?type=ws&security=tls&encryption=none&sni=nautica-cff.kloningstrife002.workers.dev&fp=chrome&path=%2F178.128.80.43-443&host=nautica-cff.kloningstrife002.workers.dev#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
@@ -58,7 +58,6 @@ vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@188.255.156.218:443?&security=tls&f
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@leviko-de0840.shopingggg.ir:443?mode=gun&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=45.145.56.78#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://c7cfb9df-6669-0001-b067-a6cebd156aa9@81.177.219.9:443?&security=tls&fp=chrome&alpn=h2%2Chttp%2F1.1&sni=qospnctxoflmacqsro.fcloudservices.site&type=tcp&headerType=none&path=%2F#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://dbbed131-4ae8-4297-a102-438a2e19b0d9@104.24.225.89:443?alpn=http%2F1.1&host=ghzo7q51sn2b5e2i1670v7dmx.pages.dev&path=%2Fvl%2Fc5R0DRvdSoEZO90UjW3StIJxLpFWZod%3Fed%3D2560&security=tls&sni=ghzo7q51sn2b5e2i1670v7dmx.pages.dev&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://e324f793-580c-43b7-9d23-58119efbcc9d@8.6.112.0:443?security=tls&type=ws&path=%2F&host=worker3.cexop17836.workers.dev&packetEncoding=xudp&sni=worker3.cexop17836.workers.dev&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ebaf39ae-45e8-445e-ac5e-c563792486f8@109.69.17.23:2095?flow=xtls-rprx-vision&security=reality&sni=ro1.corgi-community.com&fp=firefox&pbk=5BNeFgWttb0E-m_GyTLlzhs_m9dG4mcHO4AkIH-siAY&sid=ee0a56b36e7012c1#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ebaf39ae-45e8-445e-ac5e-c563792486f8@in9.corgicached.com:2095?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=5BNeFgWttb0E-m_GyTLlzhs_m9dG4mcHO4AkIH-siAY&security=reality&sid=ee0a56b36e7012c1&sni=ro1.corgi-community.com&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ec7b8366-7003-4363-802a-9a08494ffc40@aaaaaa.02o.ccwu.cc:443?encryption=none&security=tls&sni=aaaaaa.02o.ccwu.cc&fp=chrome&alpn=h2&insecure=0&allowInsecure=0&type=xhttp&host=aaaaaa.02o.ccwu.cc&path=%2FCbgYuEbptjRJU2GgeGP7I&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
