@@ -1,12 +1,11 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 8
+# Количество: 7
 vless://1417c21b-00f4-4fa3-93f6-dc519b7179bc@45.137.203.227:443?flow=xtls-rprx-vision&security=tls&sni=fajube.hagrid-connected.com&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@de-fra-2.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@de-fra-2.opentun.net:8443?mode=gun&security=reality&encryption=none&authority=www.bing.com&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&fp=chrome&spx=%2F&type=grpc&serviceName=opentun-grpc&sni=www.bing.com&sid=be7988e8#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://37aa1d34-d2be-4899-a43c-bc8c77e8f888@homestead-walloping.sports-streams.org:443?encryption=none&type=xhttp&path=%2F&host=www.gr-cdn.com&mode=auto&security=reality&sni=www.gr-cdn.com&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20TG%3A%20%40HardVpn_robot
 vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?security=reality&type=raw&sni=www.amd.com&fp=chrome&flow=xtls-rprx-vision&sid=99d2b87fbd&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://eaeb11df-db7e-48e1-8083-2f8550cca695@217.154.38.127:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo&sid=4a1fc9b79d8314d4&type=tcp&headerType=none#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot
 vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@de-fra-2.opentun.net:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&security=reality&sid=be7988e8&sni=www.bing.com&spx=%2F&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@de-fra-2.opentun.net:8443?authority=www.bing.com&encryption=none&fp=chrome&mode=gun&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&security=reality&serviceName=opentun-grpc&sid=be7988e8&sni=www.bing.com&spx=%2F&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
