@@ -1,10 +1,9 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 6
+# Количество: 5
 vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?alpn=h3&flow=xtls-rprx-vision&fp=firefox&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&security=reality&sid=446efed1ff571486&sni=www.cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://0c68b325-5c39-4b0d-b528-cdab82fc767e@84.75.64.122:443?flow=xtls-rprx-vision&fp=firefox&pbk=NVkfKQribA_P8Q5kWg2-IEf6VP_FpURKxtz_WvSr1X4&security=reality&sid=21bd66a6eed6fbff&sni=875527t.de-p2.hopnode.icu&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://0c68b325-5c39-4b0d-b528-cdab82fc767e@84.75.64.217:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=875527t.de-p2.hopnode.icu&fp=firefox&pbk=NVkfKQribA_P8Q5kWg2-IEf6VP_FpURKxtz_WvSr1X4&sid=21bd66a6eed6fbff#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://55bd4521-3f45-4749-9855-6f37d0140984@45.86.158.205:443?security=reality&sni=c624e4g.de22.hopnode.icu&fp=firefox&pbk=qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg&sid=c65dcdc7948e0259&type=grpc&serviceName=475640fa45ba&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://6b45f166-225a-4b96-8d6b-a33fcabfb54f@brookhaven.moltex.click:443?alpn=h2&authority=brookhaven.moltex.click&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=glush.wifi.v1&sni=brookhaven.moltex.click&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=inetdostup.com&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18573?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&sid=89e0494514ec&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
