@@ -1,8 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 92
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443/?type=grpc&encryption=none&flow=&serviceName=mobile.api.Event&security=tls&sni=shop-2pbd.sagereef.org&alpn=h2&fp=chrome#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 91
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?alpn=h2&security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%20%7C%20TG%3A%20%40HardVpn_robot
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?encryption=none&type=grpc&security=tls&sni=shop-2pbd.sagereef.org&fp=firefox&alpn=h2&serviceName=mobile.api.Event#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%20%7C%20TG%3A%20%40HardVpn_robot
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%20%7C%20TG%3A%20%40HardVpn_robot
