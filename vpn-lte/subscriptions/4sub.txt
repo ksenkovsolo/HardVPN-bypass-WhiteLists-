@@ -1,7 +1,10 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 11
+# Количество: 14
+vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@2.27.12.161:8443?fp=firefox&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&security=reality&serviceName=opentun-grpc&sid=be7988e8&sni=www.bing.com&type=grpc#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
+vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@2.27.12.161:8443?security=reality&sni=www.bing.com&type=grpc&serviceName=opentun-grpc&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&sid=be7988e8#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
+vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@de-fra-2.opentun.net:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&security=reality&sid=be7988e8&sni=www.bing.com&spx=%2F&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@de-fra-2.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@de-fra-2.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=none&fp=firefox&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@de-fra-2.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
