@@ -1,9 +1,10 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 5
+# Количество: 6
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.96:443?flow=xtls-rprx-vision&security=reality&sni=tr1.nfnpx.online&fp=firefox&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&sid=76fcb5564b425e62#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20TG%3A%20%40HardVpn_robot
 vless://5e0023aa-6ecd-4c29-8d65-f2c8220a9ce0@5.8.93.203:443?encryption=none&type=xhttp&path=%2F&host=liggo.love&mode=auto&security=reality&sni=liggo.love&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://5e0023aa-6ecd-4c29-8d65-f2c8220a9ce0@87.120.106.147:443?encryption=none&type=xhttp&path=%2F&host=gofuture.games&mode=auto&security=reality&sni=gofuture.games&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20TG%3A%20%40HardVpn_robot
 vless://5e0023aa-6ecd-4c29-8d65-f2c8220a9ce0@coughed-gongs.freevideochats.org:443?encryption=none&type=xhttp&path=%2F&host=liggo.love&mode=auto&security=reality&sni=liggo.love&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://5e0023aa-6ecd-4c29-8d65-f2c8220a9ce0@homestead-walloping.sports-streams.org:443?encryption=none&type=xhttp&path=%2F&host=gofuture.games&mode=auto&security=reality&sni=gofuture.games&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20TG%3A%20%40HardVpn_robot
+vless://6822f33c-55b0-41b1-8f96-644869942882@d9.fu-2.ccwu.cc:443?encryption=none&security=tls&sni=d9.fu-2.ccwu.cc&fp=chrome&alpn=http%2F1.1&insecure=0&allowInsecure=0&type=httpupgrade&host=d9.fu-2.ccwu.cc&path=%2FgXUsF8viys9mv5mnZ75b#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
