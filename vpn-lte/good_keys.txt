@@ -1,8 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 4
+# Количество: 3
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl9.hopnode.icu:443?security=reality&encryption=none&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&headerType=&fp=chrome&type=tcp&sni=55661dt.nl9.hopnode.icu&sid=e1fe01eaac657173#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e@185.86.147.158:443?security=tls&sni=portal.rerowros.ru&alpn=http%2F1.1&fp=firefox&type=ws&host=portal.rerowros.ru&path=%2Frgws%3Fx%3Dvarris2#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://cc82e6b1-0ac0-0002-9a3a-4e3627bd4340@185.99.96.22:443?type=ws&security=tls&encryption=none&sni=plugintile.videostockmarket.org&fp=firefox&path=%2Fmedia%2Fws%2F#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?security=tls&sni=inetdostup.com&alpn=http%2F1.1&type=ws&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fstream&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
