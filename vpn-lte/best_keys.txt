@@ -1,8 +1,9 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 19
+# Количество: 20
 vless://027076da-bc18-4782-9bd0-507d0c02710f@141.101.115.1:8443?alpn=http%2F1.1&host=cf-config-panel.sukot.workers.dev&path=%2F%3Fed%3D2048fp%3Dandroid&security=tls&sni=cf-config-panel.sukot.workers.dev&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://0ca59d13-49b2-477c-b0be-274ceea5dfeb@217.144.186.218:443?flow=xtls-rprx-vision&security=reality&sni=cover.pulsedvpn.ru&fp=firefox&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&sid=2d68a3ea032368b8#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://111230c1-6324-48cd-96f9-e35354de6da1@5.178.85.33:443?alpn=http%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=vk.mensnewspaper.ru&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://111230c1-6324-48cd-96f9-e35354de6da1@5.178.85.33:443?alpn=http%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=edge&security=tls&sni=vk.mensnewspaper.ru&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://111230c1-6324-48cd-96f9-e35354de6da1@5.178.85.33:443?encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=vk.mensnewspaper.ru&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
