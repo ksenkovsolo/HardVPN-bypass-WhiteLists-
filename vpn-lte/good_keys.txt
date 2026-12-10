@@ -1,8 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 4
-vless://06285b43-b428-4512-9e49-715154406d4a@45.8.93.75:443?flow=xtls-rprx-vision&security=reality&sni=st2-sitestorage.msemse.ru&fp=firefox&pbk=IRp5J4564KstKDoI5KET9R_W9FZmobaW2wn4koEgJW4&sid=6f436f54dd74608f#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
-vless://06285b43-b428-4512-9e49-715154406d4a@82.22.41.62:443?flow=xtls-rprx-vision&security=reality&sni=usher.ttvnw.net&fp=firefox&pbk=HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM&sid=db6c5ea1b87e1f59#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
-vless://6229b53d-7e13-43ed-bf31-b81d6191f0db@95.163.251.97:443?security=tls&sni=node227.rushtaxi.ru&alpn=h2%2Chttp%2F1.1&type=grpc&serviceName=grpc&mode=gun&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 3
+vless://37aa1d34-d2be-4899-a43c-bc8c77e8f888@homestead-walloping.sports-streams.org:443?encryption=none&type=xhttp&path=%2F&host=www.gr-cdn.com&mode=auto&security=reality&sni=www.gr-cdn.com&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20TG%3A%20%40HardVpn_robot
+vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?security=reality&type=raw&sni=www.amd.com&fp=chrome&flow=xtls-rprx-vision&sid=99d2b87fbd&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://eaeb11df-db7e-48e1-8083-2f8550cca695@217.154.38.127:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo&sid=4a1fc9b79d8314d4&type=tcp&headerType=none#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot
