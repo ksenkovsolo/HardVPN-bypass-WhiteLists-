@@ -1,7 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 191
+# Количество: 192
 trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
 trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?encryption=none&headerType=none&security=tls&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&type=tcp&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -117,6 +117,7 @@ vless://8892e34a-339b-4526-b88d-cf68c516231c@152.70.58.201:443?security=reality&
 vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?encryption=none&security=reality&sni=store.shiftsforge.com&fp=firefox&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&sid=1ffa7edc68cbee82&type=grpc&authority=&serviceName=sync.v1.RelayService&mode=gun#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
 vless://91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7@8.220.198.29:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4&sid=ad9e6079&sni=www.cloudflare.com&encryption=none&type=tcp#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20TG%3A%20%40HardVpn_robot
 vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?flow=xtls-rprx-vision&fp=random&host=www.cloudflare.com&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&security=reality&sid=896f52ba2cfca903&sni=www.cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@l3.j-9.de5.net:443?encryption=none&security=tls&sni=l3.j-9.de5.net&fp=chrome&alpn=h2&type=xhttp&host=l3.j-9.de5.net&path=%2Fl5YUGHnQnLgPRzcaFXTdTIk&mode=auto&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@r0.w-9.de5.net:443?encryption=none&security=tls&sni=r0.w-9.de5.net&fp=chrome&alpn=h2&type=xhttp&host=r0.w-9.de5.net&path=%2Fl5YUGHnQnLgPRzcaFXTdTIk&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@r1.w-9.de5.net:443?encryption=none&security=tls&sni=r1.w-9.de5.net&fp=chrome&alpn=h2&type=xhttp&host=r1.w-9.de5.net&path=%2Fl5YUGHnQnLgPRzcaFXTdTIk&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@t4.w-9.de5.net:443?encryption=none&security=tls&sni=t4.w-9.de5.net&fp=chrome&alpn=h2&type=xhttp&host=t4.w-9.de5.net&path=%2Fl5YUGHnQnLgPRzcaFXTdTIk&mode=auto&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
