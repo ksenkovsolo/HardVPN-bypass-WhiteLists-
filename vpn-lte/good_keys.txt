@@ -1,7 +1,11 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 5
+# Количество: 9
+vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@178.105.254.165:443?flow=xtls-rprx-vision&security=reality&sni=static85.killershop.shop&fp=chrome&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&sid=1b2a3f&encryption=none&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?&security=reality&flow=xtls-rprx-vision&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d&fp=chrome&sni=www.cloudflare.com&type=tcp&headerType=none&host=www.cloudflare.com&path=%2F#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
+vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://308e77f3-497c-44e9-bdd7-fef91bde53ac@82.148.230.249:443?&security=reality&flow=xtls-rprx-vision&pbk=zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8&sid=ae003b493b7cb759&fp=safari&sni=www.apple.com&type=tcp&headerType=none&host=www.apple.com&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@cedar74.washing.help:443?type=ws&security=tls&encryption=none&sni=cedar74.washing.help&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-gb&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://837ed6e3-e711-0011-b141-26d629470ead@185.230.53.103:443?flow=xtls-rprx-vision&security=tls&sni=ru1.venturavpn.club&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://986ae2d3-57a7-4baf-a835-169f1ec9d54b@95.129.236.216:443?alpn=http%2F1.1&encryption=none&fp=qq&path=%2Forigin%2F190546791%2Ffetch&security=tls&sni=static.content.crm.hourtley.com&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
