@@ -1,8 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 12
-vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl9.hopnode.icu:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&type=tcp&headerType=none&host=55661dt.nl9.hopnode.icu&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 9
 vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@31.58.182.10:443?encryption=none&security=reality&sni=31-58-182-10.sslip.io&fp=chrome&pbk=m0IFq-dqKgxqezj9LVq_lgr3rhL_2BIZHM4C7Jybmwc&sid=011cbb7196964a86&type=grpc&serviceName=grpc&mode=gun#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.131.15:443?flow=xtls-rprx-vision&security=reality&sni=by1.nfnpx.online&fp=firefox&pbk=jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8&sid=9169314a19131b2f&encryption=none&type=tcp#%F0%9F%87%A7%F0%9F%87%BE%20Belarus%20%7C%20TG%3A%20%40HardVpn_robot
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.4.91:443?flow=xtls-rprx-vision&security=reality&sni=pl2.nfnpx.online&fp=firefox&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503&encryption=none&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
@@ -11,6 +10,4 @@ vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?security=tls&s
 vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&encryption=none&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&headerType=none&fp=qq&spx=%252F&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=7f1e29593aa94ad1#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%7C%20TG%3A%20%40HardVpn_robot
 vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=%2F%3FTelegram---mehrosaboran&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://743aa979-b073-4884-a4fb-a67ad7683d25@84.75.64.174:443?security=reality&type=tcp&packetEncoding=xudp&sni=be54bct.nl12.hopnode.icu&fp=firefox&flow=xtls-rprx-vision&sid=5e13aacb2a4c9c41&pbk=7xixVa1i5CsAiwrPlFXHv7G2mCQbT4AvPFqnqwFrEho&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://7f3cd39b-dfb5-0067-a882-c6c980e470ea@95.129.234.114:8443?security=tls&sni=edge08.nerpvpn.net&alpn=h2&type=grpc&serviceName=nerp-bridge&mode=gun&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://7f3cd39b-dfb5-0067-a882-c6c980e470ea@95.129.234.114:8443?security=tls&sni=edge08.nerpvpn.net&alpn=h2&type=grpc&serviceName=nerp-bridge&mode=gun&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@l3.j-9.de5.net:443?encryption=none&security=tls&sni=l3.j-9.de5.net&fp=chrome&alpn=h2&type=xhttp&host=l3.j-9.de5.net&path=%2Fl5YUGHnQnLgPRzcaFXTdTIk&mode=auto&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://7f3cd39b-dfb5-0067-a882-c6c980e470ea@95.129.234.114:8443?security=tls&sni=edge08.nerpvpn.net&alpn=h2&type=grpc&serviceName=nerp-bridge&mode=gun&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
