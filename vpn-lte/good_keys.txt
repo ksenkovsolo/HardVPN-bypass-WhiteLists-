@@ -1,6 +1,9 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 2
+# Количество: 5
 vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@cedar74.washing.help:443?type=ws&security=tls&encryption=none&sni=cedar74.washing.help&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-gb&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://837ed6e3-e711-0011-b141-26d629470ead@185.230.53.103:443?flow=xtls-rprx-vision&security=tls&sni=ru1.venturavpn.club&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://986ae2d3-57a7-4baf-a835-169f1ec9d54b@95.129.236.216:443?alpn=http%2F1.1&encryption=none&fp=qq&path=%2Forigin%2F190546791%2Ffetch&security=tls&sni=static.content.crm.hourtley.com&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://a521e547-0a42-48cd-96df-1d366585e303@t9.w-9.de5.net:443?encryption=none&security=tls&sni=t9.w-9.de5.net&fp=chrome&alpn=h2&insecure=0&allowInsecure=0&type=xhttp&host=t9.w-9.de5.net&path=%2Fl5YUGHnQnLgPRzcaFXTdTIk&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vmess://eyJ2IjoiMiIsInBzIjoi8J-HuvCfh7ggVW5pdGVkIFN0YXRlcyB8IFRHOiBASGFyZFZwbl9yb2JvdCIsImFkZCI6ImF2Z29iZWF0Lm9yZyIsInBvcnQiOiI0NDMiLCJpZCI6ImVlNzE2MjM4LTA4MDgtNGRiNS1hNmJlLTE0NWRhYjQ3NTExNCIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiJhdmdvYmVhdC5vcmciLCJwYXRoIjoiL2xpbmt2d3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJhdmdvYmVhdC5vcmciLCJhbHBuIjoiIiwiZnAiOiIiLCJpbnNlY3VyZSI6IjAiLCJ2Y24iOiIiLCJwY3MiOiIifQ
