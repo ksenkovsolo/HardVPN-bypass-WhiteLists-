@@ -1,7 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 8
+# Количество: 9
 vless://151f23c8-9865-46f1-b790-99f2407a4551@37.139.32.36:443?flow=xtls-rprx-vision&security=tls&sni=fl1.zipmarine.pro&alpn=h2%2Chttp%2F1.1&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://31bb50c4-06cf-43f0-a599-71cc3e76dc10@mskmmg.dynv6.net:443?encryption=none&security=tls&sni=mskmmg.dynv6.net&fp=firefox&type=ws&host=mskmmg.dynv6.net&path=/ws-msk-de&alpn=http%2F1.1#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#%F0%9F%87%AD%F0%9F%87%B7%20Croatia%20%7C%20TG%3A%20%40HardVpn_robot
@@ -10,3 +10,4 @@ vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%
 vless://8d0cbbc1-5103-4ed4-92be-92de6131127d@119.161.102.60:12978?&security=reality&flow=xtls-rprx-vision&pbk=ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw&sid=f1d06fbb&fp=chrome&sni=www.microsoft.com&type=tcp&headerType=none&host=www.microsoft.com&path=%2F#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TG%3A%20%40HardVpn_robot
 vless://9015f0bc-2053-4ca1-9b9b-a018b97b32d2@144.31.125.60:443?alpn=h3&flow=xtls-rprx-vision&fp=chrome&pbk=SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8&security=reality&sid=85c86a9863&sni=www.intel.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://d5e99617-9ced-4ce6-b245-b29fbde535da@185.177.73.146:443?&security=reality&flow=xtls-rprx-vision&pbk=1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg&sid=288eaa92&fp=chrome&sni=www.apple.com&type=tcp&headerType=none&host=www.apple.com&path=%2F#%F0%9F%87%A8%F0%9F%87%BE%20Cyprus%20%7C%20TG%3A%20%40HardVpn_robot
+vmess://eyJhZGQiOiIxNjkuMTk3LjE0My4yMjMiLCJhaWQiOjAsImhvc3QiOiJhdmdvYmVhdC5vcmciLCJpZCI6ImVlNzE2MjM4LTA4MDgtNGRiNS1hNmJlLTE0NWRhYjQ3NTExNCIsIm5ldCI6IndzIiwicGF0aCI6Ii9saW5rdndzIiwicG9ydCI6IjQ0MyIsInBzIjoi8J-HuvCfh7ggVW5pdGVkIFN0YXRlcyB8IFRHOiBASGFyZFZwbl9yb2JvdCIsInNuaSI6ImF2Z29iZWF0Lm9yZyIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ
