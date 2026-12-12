@@ -2,6 +2,7 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://7e38bd8f-c4b6-49c4-8b53-4efb7055dce5@82.202.136.113:443?flow=xtls-rprx-vision&security=reality&sni=user-ru24.nfnpx.online&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&sid=ce4cd8d433634055&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://7e38bd8f-c4b6-49c4-8b53-4efb7055dce5@95.174.92.103:443?flow=xtls-rprx-vision&fp=firefox&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&security=reality&sid=ce4cd8d433634055&sni=user-ru24.nfnpx.online&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://7e38bd8f-c4b6-49c4-8b53-4efb7055dce5@95.174.92.103:443?flow=xtls-rprx-vision&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&security=reality&sid=ce4cd8d433634055&sni=user-ru24.nfnpx.online&type=tcp&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://7e38bd8f-c4b6-49c4-8b53-4efb7055dce5@95.174.92.103:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&sid=ce4cd8d433634055&sni=user-ru24.nfnpx.online&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -101,4 +102,3 @@ vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&se
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&security=tls&sni=45.145.56.78&fp=edge&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?security=tls&sni=45.145.56.78&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@193.233.91.195:443?encryption=none&security=reality&sni=tiktokv.com&fp=firefox&pbk=fNIKVsQiPCZ6U78-7lI17AltVqoLrNbw6hv3nLL0o1A&sid=96b9de8f&type=grpc&authority=&serviceName=grpc&mode=gun#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@46.8.221.224:7443?type=xhttp&security=reality&pbk=RZrFKQenMF6vr7jVfSln3As7GGf4tLURFYm8E272FhY&sid=4c80549b&sni=dogs.abvphelp.cc&path=%2Fd35bfec7-6aa4-4a32-829e-f375fbfa1e44&host=dogs.abvphelp.cc&mode=auto&encryption=none&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
