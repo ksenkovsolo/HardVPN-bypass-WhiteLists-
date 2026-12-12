@@ -1,11 +1,6 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 7
-vless://070845a9-ab82-4ff3-8392-8eec4634fec8@91.243.82.215:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=profitscheck.com&fp=edge&pbk=vUqDEx0U33StHVKNQz11H_FsuwVmfqwUZlRNv0zmvzY&sid=a7f3c91e2b6d0485&type=tcp&headerType=none#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@at-108-nsl7.new-wave-split.site:8444?encryption=none&type=xhttp&security=tls&sni=at-108-nsl7.new-wave-split.site&fp=firefox&alpn=h2%2Chttp/1.1&path=/xh&host=at-108-nsl7.new-wave-split.site&mode=auto#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%7C%20TG%3A%20%40HardVpn_robot
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@85.208.86.249:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&sid=ce4cd8d433634055&sni=user-ru24.nfnpx.online#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@95.174.92.103:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503&sni=pl2.nfnpx.online#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@pl4.starmy.store:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=pl4.starmy.store&fp=edge&pbk=R1v_XvIRetYKeMeUwzQssYZMpCUfuJEZn5-XpZohGkI&sid=bf47abd5b860d382&type=tcp&headerType=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
-vless://2d4b819d-6fa6-4db2-8434-61e7db0fe93c@141.101.121.220:443?fp=chrome&host=cf.zhahui.de5.net&path=%2F&security=tls&sni=cf.zhahui.de5.net&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 2
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18573?encryption=none&flow=xtls-rprx-vision&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&security=reality&sid=89e0494514ec&sni=www.oracle.com&type=raw&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vmess://eyJ2IjpudWxsLCJwcyI6IvCfh7rwn4e4IFVuaXRlZCBTdGF0ZXMgfCBURzogQEhhcmRWcG5fcm9ib3QiLCJhZGQiOiIxOTIuOS4yNTAuMjQxIiwicG9ydCI6NDQzLCJpZCI6ImVlNzE2MjM4LTA4MDgtNGRiNS1hNmJlLTE0NWRhYjQ3NTExNCIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjpudWxsLCJob3N0IjoiIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii9saW5rdndzIiwidGxzIjoidGxzIiwic25pIjoiYXZnb2JlYXQub3JnIiwiZnAiOm51bGwsIm5hbWUiOiJVUyDwn4e68J-HuCB8IEBSYXlkaWthbHggfCBDQzZEMUUifQ
