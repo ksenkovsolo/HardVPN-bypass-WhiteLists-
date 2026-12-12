@@ -1,6 +1,10 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 2
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@144.31.7.244:443?security=reality&flow=xtls-rprx-vision&fp=edge&pbk=SpJ_m3x3l5BoaLACieepIXKqJyJecO9Tbw3Y7s-_qBI&sid=7c4615605525e3b4&sni=fin7.starmy.store#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 6
+vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@85.208.86.249:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=user-ru24.nfnpx.online&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&sid=ce4cd8d433634055&spx=%2F&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@pl4.starmy.store:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=pl4.starmy.store&fp=edge&pbk=R1v_XvIRetYKeMeUwzQssYZMpCUfuJEZn5-XpZohGkI&sid=bf47abd5b860d382&type=tcp&headerType=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
+vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=/?TELEGRAM---------MigMigVPNSHOP---&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://885111bf-fe71-0001-9aad-21f958c39699@api.14887277.xyz:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=fade.api.14887277.xyz&path=%2Fsession-ws&security=tls&sni=bioton-trade.ru&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?security=tls&sni=45.145.56.78&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?flow=xtls-rprx-vision&security=reality&sni=fi.nepulsed.org&fp=chrome&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&sid=2d68a3ea032368b8#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
