@@ -1,7 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 11
+# Количество: 12
 trojan://UX82473651@91.243.81.119:443?type=tcp&security=tls&sni=keen-mammal.otter826.click#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TG%3A%20%40HardVpn_robot
 vless://07a729cc-51f2-491f-be91-0da49e9513f2@nnnddns.aether-runet.top:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=slowkd.sadiepinki.com&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&sid=9c2378562188c3cb&fp=firefox&spx=/#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@144.31.7.244:443?security=reality&flow=xtls-rprx-vision&fp=edge&pbk=SpJ_m3x3l5BoaLACieepIXKqJyJecO9Tbw3Y7s-_qBI&sid=7c4615605525e3b4&sni=fin7.starmy.store#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
@@ -12,4 +12,5 @@ vless://6a372143-4382-428c-863b-1c74a032f2a4@3.fan-video.study:443?encryption=no
 vless://866565ff-aca7-4ab8-9d3a-5147552b0791@176.124.212.32:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fabienne.fastly-cdn.org&pbk=1_FZ0m1pzXATVPx7YizN2jruWJh2OGAnzsWjYclWOwU&sid=3e0a99644f152b54&fp=edge&spx=/#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@n8.w-9.de5.net:443?encryption=none&security=tls&sni=n8.w-9.de5.net&fp=chrome&alpn=h2&type=xhttp&host=n8.w-9.de5.net&path=%2FwlZvv5P7CTbrV2osXoG&mode=auto&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://9d4471f8-9fb9-4d96-96d8-7ae5f17d098b@usa4.nfnpx.online:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=usa4.nfnpx.online&fp=firefox&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503&spx=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://e818a20d-9bcd-4744-9061-ca51b9c8aeea@cctvhikvision.center:443?fp=chrome&host=wallweb-4ez.pages.dev&path=%2F&security=tls&sni=wallweb-4ez.pages.dev&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@45.139.27.238:443?flow=xtls-rprx-vision&security=reality&sni=fi.chick-chirik.com&pbk=2v1vd2gw3A9Sw6w36s63QaSeMYnY4DrkEPUdKAbBPzE&sid=25f11b01338a8963&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
