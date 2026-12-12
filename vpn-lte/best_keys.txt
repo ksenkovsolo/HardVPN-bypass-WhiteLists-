@@ -1,10 +1,4 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 6
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@85.208.86.249:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=pl5.starmy.store&pbk=qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8&sid=ae31864abedb1b6a&spx=%2F&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@85.208.86.249:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=pl5.starmy.store&pbk=qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8&sid=ae31864abedb1b6a&spx=%2F&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@89.232.177.203:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=by2.nfnpx.online&pbk=1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8&sid=105c8ced5e3ffd65&spx=%2F&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@89.232.177.203:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=by2.nfnpx.online&pbk=1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8&sid=105c8ced5e3ffd65&spx=%2F&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vmess://eyJ2IjpudWxsLCJwcyI6IvCfh7rwn4e4IFVuaXRlZCBTdGF0ZXMgfCBURzogQEhhcmRWcG5fcm9ib3QiLCJhZGQiOiIxOTIuOS4yNTAuMjQxIiwicG9ydCI6NDQzLCJpZCI6ImVlNzE2MjM4LTA4MDgtNGRiNS1hNmJlLTE0NWRhYjQ3NTExNCIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjpudWxsLCJob3N0IjoiIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii9saW5rdndzIiwidGxzIjoidGxzIiwic25pIjoiYXZnb2JlYXQub3JnIiwiZnAiOm51bGwsIm5hbWUiOiJVUyDwn4e68J-HuCB8IEBSYXlkaWthbHggfCBDQzZEMUUifQ
-vmess://eyJhZGQiOiJ1azAxYS5hbnljby52aXAiLCJhaWQiOjAsImhvc3QiOiJ3d3cuYmluZy5jb20iLCJpZCI6IjkyNDJkZGIzLTRiNWMtNDUxZS04OTBhLTdkNzI5NGEyOGY4ZiIsIm5ldCI6IndzIiwicGF0aCI6Ii9jY0xTL2ZzbGRzZV8xOTIubTN1OCIsInBvcnQiOjQ0MywicHMiOiLwn4es8J-HpyBVbml0ZWQgS2luZ2RvbSB8IFRHOiBASGFyZFZwbl9yb2JvdCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0
+# Количество: 0
