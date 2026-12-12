@@ -1,7 +1,8 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 77
+# Количество: 78
+vless://a521e547-0a42-48cd-96df-1d366585e303@r7.w-9.de5.net:443?type=xhttp&security=tls&fp=chrome&sni=r7.w-9.de5.net&path=/hrdWLLa0AEM2Z8TnfVX2o&host=r7.w-9.de5.net&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://a521e547-0a42-48cd-96df-1d366585e303@t5.w-9.de5.net:443?encryption=none&security=tls&sni=t5.w-9.de5.net&fp=chrome&alpn=h2&type=xhttp&host=t5.w-9.de5.net&path=%2Fl5YUGHnQnLgPRzcaFXTdTIk&mode=auto&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://a521e547-0a42-48cd-96df-1d366585e303@t9.w-9.de5.net:443?encryption=none&security=tls&sni=t9.w-9.de5.net&fp=chrome&alpn=h2&insecure=0&allowInsecure=0&type=xhttp&host=t9.w-9.de5.net&path=%2Fl5YUGHnQnLgPRzcaFXTdTIk&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://a9326747-fcd9-466d-b451-9495457edfae@ultrade9.scalenot.com:443?security=reality&encryption=none&pbk=569wS1NplrATtDNPloCVs9H6kA2W05ab9KNMO7LFIhs&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=54861d36#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot

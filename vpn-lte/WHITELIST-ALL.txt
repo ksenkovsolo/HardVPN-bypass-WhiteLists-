@@ -1,7 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 277
+# Количество: 278
 vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@176.108.248.28:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=pl4.starmy.store&fp=edge&pbk=R1v_XvIRetYKeMeUwzQssYZMpCUfuJEZn5-XpZohGkI&sid=a9e23792e84e27a3&type=tcp&headerType=none#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@45.132.178.173:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ger10.starmy.store&fp=edge&pbk=KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw&sid=3e8477a53e7269ba&type=tcp&headerType=none#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@45.132.178.181:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=user-ru24.nfnpx.online&fp=firefox&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&sid=ce4cd8d433634055&spx=%2F#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -181,6 +181,7 @@ vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@n8.w-9.de5.net:443?encryption=none&
 vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@q9.w-9.de5.net:443?encryption=none&security=tls&sni=q9.w-9.de5.net&fp=chrome&alpn=h2&type=xhttp&host=q9.w-9.de5.net&path=%2Fl5YUGHnQnLgPRzcaFXTdTIk&mode=auto&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@q9.w-9.de5.net:443?encryption=none&security=tls&sni=q9.w-9.de5.net&fp=chrome&alpn=h2&type=xhttp&host=q9.w-9.de5.net&path=%2FwlZvv5P7CTbrV2osXoG&mode=auto&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@r0.w-9.de5.net:443?encryption=none&security=tls&sni=r0.w-9.de5.net&fp=chrome&alpn=h2&type=xhttp&host=r0.w-9.de5.net&path=%2Fl5YUGHnQnLgPRzcaFXTdTIk&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@r2.w-9.de5.net:443?encryption=none&security=tls&sni=r2.w-9.de5.net&fp=chrome&alpn=h2&type=xhttp&host=r2.w-9.de5.net&path=%2Fl5YUGHnQnLgPRzcaFXTdTIk&mode=auto&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@t4.w-9.de5.net:443?encryption=none&security=tls&sni=t4.w-9.de5.net&fp=chrome&alpn=h2&type=xhttp&host=t4.w-9.de5.net&path=%2Fl5YUGHnQnLgPRzcaFXTdTIk&mode=auto&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://978a52ab-646a-4460-a5a4-8a57e0c2085b@t9.w-9.de5.net:443?encryption=none&security=tls&sni=t9.w-9.de5.net&fp=chrome&alpn=h2&type=xhttp&host=t9.w-9.de5.net&path=%2FwlZvv5P7CTbrV2osXoG&mode=auto&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&sni=multilocation.voskvpn.ru&alpn=h2&fp=firefox&type=grpc&serviceName=vosk-grpc#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
