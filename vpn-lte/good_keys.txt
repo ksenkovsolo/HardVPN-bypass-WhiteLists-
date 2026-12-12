@@ -1,7 +1,6 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 3
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@pl4.starmy.store:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=pl4.starmy.store&fp=edge&pbk=R1v_XvIRetYKeMeUwzQssYZMpCUfuJEZn5-XpZohGkI&sid=bf47abd5b860d382&type=tcp&headerType=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 2
 vless://3f053e97-3329-459c-bf20-d8c74ca7d03a@95.81.123.150:8443?encryption=none&security=reality&sni=make-academy.ru&fp=firefox&pbk=oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs&sid=11fabcaec9235f38&packetEncoding=xudp&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&type=xhttp&security=tls&sni=ru-nltw1.wemakecode.ru&fp=firefox&path=%2Fapi%2Fv2%2Fnl-xhttp%2F&host=ru-nltw1.wemakecode.ru&mode=auto&extra=%7B%22mode%22%3A%22stream-up%22%2C%22xmux%22%3A%7B%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A1%7D%7D#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
