@@ -2,6 +2,7 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://29e1d505-0956-4971-923d-74462a373570@194.55.239.73:443?alpn=http%2F1.1&encryption=none&host=node72.overcdn.ru&path=%2FJdo34RLds&security=tls&sni=node72.overcdn.ru&type=ws&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://29e1d505-0956-4971-923d-74462a373570@37.143.15.28:443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=grpc&sni=polyartwo.speedload.ru&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://29e1d505-0956-4971-923d-74462a373570@37.143.15.28:443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=qq&mode=gun&security=tls&serviceName=grpc&sni=polyartwo.speedload.ru&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://29e1d505-0956-4971-923d-74462a373570@37.143.15.28:443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=safari&mode=gun&security=tls&serviceName=grpc&sni=polyartwo.speedload.ru&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -101,4 +102,3 @@ vless://6b15d456-3843-411d-9812-da7a57df4e0a@be54bct.nl12.hopnode.icu:443?encryp
 vless://6b15d456-3843-411d-9812-da7a57df4e0a@be54bct.nl12.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=be54bct.nl12.hopnode.icu&pbk=7xixVa1i5CsAiwrPlFXHv7G2mCQbT4AvPFqnqwFrEho&sid=5e13aacb2a4c9c41&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@178.212.35.198:443?alpn=h3&fp=chrome&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&security=reality&sid=6bdc8320&sni=www.cloudflare.com&type=tcp#%F0%9F%87%AE%F0%9F%87%B3%20India%20%7C%20TG%3A%20%40HardVpn_robot
 vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@178.212.35.198:443?fp=random&host=www.cloudflare.com&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&security=reality&sid=6bdc8320&sni=www.cloudflare.com&type=tcp#%F0%9F%87%AE%F0%9F%87%B3%20India%20%7C%20TG%3A%20%40HardVpn_robot
-vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?&security=reality&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&fp=chrome&sni=90ac46t.msk1.safetunn.shop&type=tcp&headerType=none&path=%2F#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
