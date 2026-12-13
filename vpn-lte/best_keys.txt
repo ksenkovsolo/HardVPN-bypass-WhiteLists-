@@ -1,10 +1,4 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 6
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@176.108.255.143:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=user-ru24.nfnpx.online&fp=firefox&security=reality&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&sid=ce4cd8d433634055#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://5ea00b3d-3281-4278-8119-42ac19c37756@hostelers-vocatives.freevideochats.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn2.worldoftanks.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@152.53.182.222:8443?&security=reality&flow=xtls-rprx-vision&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&sid=10e6b484e4ec&fp=chrome&sni=www.github.com&type=tcp&headerType=none&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=pl2.omgcloud.ru&type=grpc&serviceName=&mode=gun#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
-vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?&security=tls&sni=pl2.omgcloud.ru&type=grpc&serviceName=&mode=gun#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
-vmess://eyJhZGQiOiJ1czAzMjAxOS5zc2dyZWVuLm9yZyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiYjM2ZDViZmUtM2E0YS00ZDk0LWIzZWYtMDE4NmZhMDFkOWMzIiwibmV0Ijoid3MiLCJwYXRoIjoiL3dlcyIsInBvcnQiOiI0NDMiLCJwcyI6IvCfh7rwn4e4IFVuaXRlZCBTdGF0ZXMgfCBURzogQEhhcmRWcG5fcm9ib3QiLCJzbmkiOiJ1czAzMjAxOS5zc2dyZWVuLm9yZyIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ
+# Количество: 0
