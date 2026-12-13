@@ -1,6 +1,12 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 2
+# Количество: 8
 vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?security=reality&sni=dl.google.com&fp=qq&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&type=grpc&serviceName=grpc-tunnel&mode=multi#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?security=reality&type=tcp&sni=www.microsoft.com&fp=random&flow=xtls-rprx-vision&sid=684c7531e599dec0&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20TG%3A%20%40HardVpn_robot
+vless://7967bf59-57e3-4cde-9898-527b0fe60022@185.225.195.7:8443?security=tls&type=ws&path=%2Fdula%3FTelegram-WangCai2&host=speed.dulacloud.store&ed=2560&sni=speed.dulacloud.store&fp=chrome&encryption=none#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%7C%20TG%3A%20%40HardVpn_robot
+vless://a0cbcae7-53b0-5972-a140-c896694207c2@142.111.17.243:443?encryption=none&fp=&pbk=QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw&security=reality&sid=85338d3f6157600a&sni=www.microsoft.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://a0cbcae7-53b0-5972-a140-c896694207c2@142.111.17.243:443?security=reality&sni=www.microsoft.com&fp=chrome&pbk=QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw&sid=85338d3f6157600a#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://a0cbcae7-53b0-5972-a140-c896694207c2@us02.dedione.mirrorspeed.com:443?fp=chrome&pbk=QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw&security=reality&sid=85338d3f6157600a&sni=www.microsoft.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://a0cbcae7-53b0-5972-a140-c896694207c2@us02.dedione.mirrorspeed.com:443?fp=firefox&pbk=QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw&security=reality&sid=85338d3f6157600a&sni=www.microsoft.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://aaae4a69-4dfa-0001-87e7-c65107bdca05@api.14887277.xyz:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=fade.api.14887277.xyz&path=%2Fsession-ws&security=tls&sni=bioton-trade.ru&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
