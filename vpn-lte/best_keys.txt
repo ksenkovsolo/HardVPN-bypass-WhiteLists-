@@ -1,5 +1,6 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 1
-vless://0b110f66-791c-4cf3-8c7b-a47bec212848@78.159.246.34:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=dEFU_6GUGwQ-w0iPTjLx09-h_9iV2YXEL5KZb7RSYxs&sid=d9128e746fe61e20&sni=lts.xanka.best#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 2
+vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?fp=chrome&sni=www.cloudflare.com&headerType=none&security=reality&type=tcp&host=/?Telegram—PLANB_NET—PLANB_NET—PLANB_NET—PLANB_NET&flow=xtls-rprx-vision&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?security=reality&encryption=none&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&host=%2F%3FTelegram---%40bored_vpn&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
