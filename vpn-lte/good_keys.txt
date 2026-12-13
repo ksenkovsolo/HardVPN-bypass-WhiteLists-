@@ -1,9 +1,11 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 5
+# Количество: 7
 vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@pl5.starmy.store:443?security=reality&encryption=none&pbk=qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8&headerType=none&fp=edge&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=pl5.starmy.store&sid=0f8671ebcdfb3d6b#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://377e99dd-f99a-480f-b55d-481d4bc9ee84@77.221.137.39:443?type=ws&security=tls&encryption=none&sni=servicequote.lucheeebezlimitnoekino.stream&path=%2Fmedia%2Fws%2F#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
 vless://37f72dc8-0cac-4cab-a820-9c911d0011f7@brookhaven.moltex.click:443?encryption=none&type=grpc&mode=gun&serviceName=glush.wifi.v1&authority=brookhaven.moltex.click&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22delays%22%3A%5B%220%22%5D%2C%22length%22%3A%2210-20%22%2C%22lengths%22%3A%5B%2210-20%22%5D%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%7D&security=tls&sni=brookhaven.moltex.click&alpn=h2&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY&security=reality&sid=19253fae84102271&sni=www.cloudflare.com&type=raw#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://48ef9638-de34-46d6-8542-685cd9801509@ru77lyci.edgecdn.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=media.imgpotok.top&pbk=zaw5Zm9Ojkr3Qygc-q1J0tOdiGeaDmTeQGsoqjZEsAE&sid=4784add9&fp=firefox&spx=/#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://48ef9638-de34-46d6-8542-685cd9801509@ru77lyci.edgecdn.pro:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=zaw5Zm9Ojkr3Qygc-q1J0tOdiGeaDmTeQGsoqjZEsAE&sid=4784add9&sni=media.imgpotok.top#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://7e38bd8f-c4b6-49c4-8b53-4efb7055dce5@176.108.248.28:443?flow=xtls-rprx-vision&security=reality&sni=user-ru24.nfnpx.online&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&sid=ce4cd8d433634055&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
