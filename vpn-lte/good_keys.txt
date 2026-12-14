@@ -2,6 +2,6 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 3
-vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@de-121-gkmp.onemoretry.ru:8444?encryption=none&type=xhttp&security=tls&sni=de-121-gkmp.onemoretry.ru&fp=firefox&alpn=h2%2Chttp/1.1&path=/xh&host=de-121-gkmp.onemoretry.ru&mode=auto#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://48ef9638-de34-46d6-8542-685cd9801509@ru77lyci.edgecdn.pro:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=zaw5Zm9Ojkr3Qygc-q1J0tOdiGeaDmTeQGsoqjZEsAE&sid=4784add9&sni=media.imgpotok.top#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://7967bf59-57e3-4cde-9898-527b0fe60022@185.225.195.7:8443?security=tls&type=ws&path=%2Fdula%3FTelegram-WangCai2&host=speed.dulacloud.store&ed=2560&sni=speed.dulacloud.store&fp=chrome&encryption=none#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@frame47.northcreek.top:443?alpn=http%2F1.1&host=frame47.northcreek.top&path=%2Fapi%2Fframe%2Ff47-nl&security=tls&sni=frame47.northcreek.top&type=ws&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
