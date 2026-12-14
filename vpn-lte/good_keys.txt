@@ -1,12 +1,11 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 8
-trojan://UX82473651@82.117.226.55:443?security=tls&sni=fit-tarpon.otter826.click&fp=chrome&type=tcp&headerType=none#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 7
 vless://43da38b6-16fa-47ee-a872-c225f6d7121c@185.148.14.127:443?encryption=none&security=tls&sni=senflarelink-node-qf59k5.pages.dev&fp=chrome&type=ws&host=senflarelink-node-qf59k5.pages.dev&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://43da38b6-16fa-47ee-a872-c225f6d7121c@185.148.14.142:443?encryption=none&security=tls&sni=senflarelink-node-2lre7k.pages.dev&fp=chrome&type=ws&host=senflarelink-node-2lre7k.pages.dev&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://43da38b6-16fa-47ee-a872-c225f6d7121c@60.246.9.58:443?encryption=none&security=tls&sni=senflarelink-node-86rj98.pages.dev&fp=chrome&type=ws&host=senflarelink-node-86rj98.pages.dev&path=%2F#%F0%9F%87%B2%F0%9F%87%B4%20Macao%20%7C%20TG%3A%20%40HardVpn_robot
 vless://43da38b6-16fa-47ee-a872-c225f6d7121c@64.186.244.130:18443?encryption=none&security=tls&sni=senflarelink-node-2de91d.pages.dev&fp=chrome&type=ws&host=senflarelink-node-2de91d.pages.dev&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://55c344e6-4a63-4cbe-aa1b-a4608f17651d@78.159.246.34:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=D5O4nlmn8d3r2okzJyMjbxeXzsKTrVSuaCEs-Q8e3j0&security=reality&sid=4d3068f7578dd33d&sni=1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://5f0b85cd-8342-47d4-aad7-bf46f82eed74@netmelli-ch.free-servis-111.workers.dev:443?path=/stream/DEVCOP/bf46f82eed74/loc-1?ed=2048&security=tls&encryption=none&insecure=0&host=netmelli-ch.free-servis-111.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=netmelli-ch.free-servis-111.workers.dev#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?&security=tls&fp=chrome&sni=45.145.56.78&type=grpc&serviceName=&mode=gun#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?security=tls&sni=45.145.56.78&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://7b102311-43fd-4e8f-877e-8090623c101d@172.67.174.198:443?host=putak.wopexiv687.workers.dev&path=%2Fproxyip%3D103.229.31.44&security=tls&sni=putak.wopexiv687.workers.dev&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
