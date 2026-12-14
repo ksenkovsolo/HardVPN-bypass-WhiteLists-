@@ -1,7 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 352
+# Количество: 351
 trojan://70756c73-0000-4000-8000-650000000000@199.181.197.99:443?sni=parsa-panel-u48we.wotic15356.workers.dev&type=ws&path=%2Fpulse&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
 trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TG%3A%20%40HardVpn_robot
@@ -297,7 +297,6 @@ vless://ebdfaf99-41d8-4e48-8196-d54510ffb556@45.129.242.56:443?encryption=none&f
 vless://ec7b8366-7003-4363-802a-9a08494ffc40@1.02o.ccwu.cc:443?type=xhttp&security=tls&fp=chrome&sni=1.02o.ccwu.cc&path=/CbgYuEbptjRJU2GgeGP7I&host=1.02o.ccwu.cc&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ec7b8366-7003-4363-802a-9a08494ffc40@104.21.34.34:443?security=tls&sni=aaa.02o.ccwu.cc&type=xhttp&host=aaa.02o.ccwu.cc&path=%2FCbgYuEbptjRJU2GgeGP7I&fp=chrome&alpn=h2#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ec7b8366-7003-4363-802a-9a08494ffc40@172.67.167.217:443?security=tls&sni=aaa.02o.ccwu.cc&type=xhttp&host=aaa.02o.ccwu.cc&path=%2FCbgYuEbptjRJU2GgeGP7I&fp=chrome&alpn=h2#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://ec7b8366-7003-4363-802a-9a08494ffc40@3.02o.ccwu.cc:443?type=xhttp&security=tls&path=/BDKFvykLiPDbBzKme3BbUWOxeu2O&sni=3.02o.ccwu.cc#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ec7b8366-7003-4363-802a-9a08494ffc40@9.02o.ccwu.cc:443?encryption=none&security=tls&sni=9.02o.ccwu.cc&fp=chrome&alpn=h2&type=xhttp&host=9.02o.ccwu.cc&path=%2FCbgYuEbptjRJU2GgeGP7I&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ec7b8366-7003-4363-802a-9a08494ffc40@dd.044444444.xyz:443?mode=auto&path=/puYU12DyuzVYKBoomq&security=tls&encryption=none&insecure=0&host=dd.044444444.xyz&fp=chrome&type=xhttp&allowInsecure=0&sni=dd.044444444.xyz#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ec7b8366-7003-4363-802a-9a08494ffc40@qqqqqqq.3hi.ccwu.cc:443?encryption=none&security=tls&sni=qqqqqqq.3hi.ccwu.cc&fp=chrome&alpn=h2&type=xhttp&host=qqqqqqq.3hi.ccwu.cc&path=%2FBVWRU7lOr7NKhiOBSVT4CB1STf&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
