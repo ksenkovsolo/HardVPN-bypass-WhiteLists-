@@ -1,11 +1,10 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 7
+# Количество: 6
+trojan://ecwAy_YmyuP6GpqkmJWWNsXbB6Rj_M69@80.66.65.203:8443?security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@7c0838t.de18.safetunn.shop:443?encryption=none&security=reality&sni=7c0838t.de18.safetunn.shop&pbk=F8pbRR5bpvXacLJjO-Vm0CYwN4ckbTIjfWgsEGey3yk&sid=17d0adf3c7d8345b&fp=firefox&type=xhttp&path=/&host=7c0838t.de18.safetunn.shop&mode=auto#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
 vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@7c0838t.de18.safetunn.shop:443?encryption=none&type=xhttp&security=reality&sni=7c0838t.de18.safetunn.shop&pbk=F8pbRR5bpvXacLJjO-Vm0CYwN4ckbTIjfWgsEGey3yk&sid=17d0adf3c7d8345b&fp=firefox&spx=%2F&path=%2F&mode=auto#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
 vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@84.75.64.219:443?encryption=none&security=reality&sni=7c0838t.de18.safetunn.shop&pbk=F8pbRR5bpvXacLJjO-Vm0CYwN4ckbTIjfWgsEGey3yk&sid=17d0adf3c7d8345b&fp=firefox&type=xhttp&path=/&host=84.75.64.219&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@84.75.64.219:443?security=reality&sni=7c0838t.de18.safetunn.shop&fp=firefox&pbk=F8pbRR5bpvXacLJjO-Vm0CYwN4ckbTIjfWgsEGey3yk&sid=17d0adf3c7d8345b&type=xhttp&path=%2F&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@bcfac2g.pl4.hopnode.icu:443?encryption=none&type=grpc&security=reality&sni=bcfac2g.pl4.hopnode.icu&pbk=dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY&sid=ed2826587d6cd9a7&fp=firefox&spx=/&serviceName=a3bc68a87656#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
-vless://3862f6fd-18a5-0001-bffe-391bba363eb5@api.14887277.xyz:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=fade.api.14887277.xyz&path=%2Fsession-ws&security=tls&sni=bioton-trade.ru&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://885111bf-fe71-0001-9aad-21f958c39699@api.14887277.xyz:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=fade.api.14887277.xyz&path=%2Fsession-ws&security=tls&sni=bioton-trade.ru&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
