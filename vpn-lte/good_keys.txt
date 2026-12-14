@@ -1,5 +1,11 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 1
-vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=pl2.omgcloud.ru&type=grpc&serviceName=&mode=gun#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 7
+trojan://UX82473651@82.117.226.55:443?security=tls&sni=fit-tarpon.otter826.click&fp=chrome&type=tcp&headerType=none#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20TG%3A%20%40HardVpn_robot
+vless://43da38b6-16fa-47ee-a872-c225f6d7121c@185.148.14.127:443?encryption=none&security=tls&sni=senflarelink-node-qf59k5.pages.dev&fp=chrome&type=ws&host=senflarelink-node-qf59k5.pages.dev&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://43da38b6-16fa-47ee-a872-c225f6d7121c@185.148.14.142:443?encryption=none&security=tls&sni=senflarelink-node-2lre7k.pages.dev&fp=chrome&type=ws&host=senflarelink-node-2lre7k.pages.dev&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://43da38b6-16fa-47ee-a872-c225f6d7121c@60.246.9.58:443?encryption=none&security=tls&sni=senflarelink-node-86rj98.pages.dev&fp=chrome&type=ws&host=senflarelink-node-86rj98.pages.dev&path=%2F#%F0%9F%87%B2%F0%9F%87%B4%20Macao%20%7C%20TG%3A%20%40HardVpn_robot
+vless://43da38b6-16fa-47ee-a872-c225f6d7121c@64.186.244.130:18443?encryption=none&security=tls&sni=senflarelink-node-2de91d.pages.dev&fp=chrome&type=ws&host=senflarelink-node-2de91d.pages.dev&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?&security=tls&fp=chrome&sni=45.145.56.78&type=grpc&serviceName=&mode=gun#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?security=tls&sni=45.145.56.78&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
