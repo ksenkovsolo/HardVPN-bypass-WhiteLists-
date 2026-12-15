@@ -2,6 +2,7 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98@n9.20260926-0x.ccwu.cc:443?encryption=none&security=tls&sni=n9.20260926-0x.ccwu.cc&fp=chrome&alpn=http%2F1.1&type=httpupgrade&host=n9.20260926-0x.ccwu.cc&path=%2Fm8KeSXMiVCuEBVozMsGN766ZWk#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98@y4.20260926-0x.ccwu.cc:443?encryption=none&security=tls&sni=y4.20260926-0x.ccwu.cc&fp=chrome&alpn=http%2F1.1&type=httpupgrade&host=y4.20260926-0x.ccwu.cc&path=%2Fm8KeSXMiVCuEBVozMsGN766ZWk#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://50414e45-4c5f-5a45-5553-02f655f579ee@104.24.181.93:8443?path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&security=tls&host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&fp=unsafe&type=ws&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.21:443?type=xhttp&security=reality&fp=chrome&pbk=tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ&sid=dcbb9788acdda38b&sni=b99f90x.es2.hopnode.icu&path=/1ea3c31d6df9&mode=auto&encryption=none#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20%7C%20TG%3A%20%40HardVpn_robot
@@ -101,4 +102,3 @@ vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?&security=tls&fp=
 vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&encryption=none&insecure=0&fp=chrome&spx=%2F%3F&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&encryption=none&insecure=0&fp=chrome&spx=/&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
-vless://9dccb87c-bc65-0001-9489-eb5fe34abc29@185.178.208.167:443?security=tls&sni=bioton-trade.ru&alpn=http/1.1&fp=firefox&type=ws&path=/session-ws&host=fade.api.14887277.xyz&packetEncoding=xudp&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
