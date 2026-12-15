@@ -1,0 +1,5 @@
+# profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
+# profile-update-interval: 2
+#announce: Более хорошие подписки в TG: @hardvpn_robot
+# Количество: 1
+vmess://eyJhZGQiOiJzYWFzLnNpbi5mYW4iLCJhaWQiOjAsImhvc3QiOiJjZjUuNjM0MTkzLnh5eiIsImlkIjoiMDhkOGEwMmYtMTE1Yi00ODRiLTgwNTUtMTQ5ODNlNGFkZDEzIiwibmV0Ijoid3MiLCJwYXRoIjoiMDhkOGEwMmYtMTE1Yi00ODRiLTgwNTUtMTQ5ODNlNGFkZDEzLXZtIiwicG9ydCI6IjgwIiwicHMiOiLwn4e68J-HuCBVbml0ZWQgU3RhdGVzIHwgVEc6IEBIYXJkVnBuX3JvYm90Iiwic25pIjoiY2Y1LjYzNDE5My54eXoiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0
