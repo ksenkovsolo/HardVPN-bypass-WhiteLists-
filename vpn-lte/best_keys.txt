@@ -1,9 +1,8 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 5
-vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@bcfac2g.pl4.fernpath.top:443?encryption=none&type=grpc&security=reality&sni=bcfac2g.pl4.fernpath.top&pbk=dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY&sid=ed2826587d6cd9a7&fp=firefox&spx=/&serviceName=a3bc68a87656#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
-vless://56a0d84f-2bfe-446d-b2b2-ba16831fdcc8@195.133.50.213:8443?encryption=none&security=tls&serviceName=vosk-grpc&sni=multilocation.voskvpn.ru&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=/?TELEGRAM---ICV2RAY---ICV2RAY---ICV2RAY---ICV2RAY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://98ee4378-7ea1-4578-ba6d-c3bbe1d615bb@ac41bet.lt1.hopnode.icu:443?encryption=none&type=tcp&security=reality&sni=ac41bet.lt1.hopnode.icu&pbk=6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI&sid=392a64e80208ccbf&fp=chrome&spx=/#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
-vless://b6bb120a-b681-43a4-a454-f9e2dcb435e2@turk-04.file-rkat.online:443?type=xhttp&security=reality&pbk=FxpBoFph9_zDrPXaJbHb-DF8Z2dfA1Yiz6_NGSpLUiI&sid=c662ca5c26ebe0cc&sni=turk-04.file-rkat.online&path=%2Fpublic%2F7457e26e&mode=packet-up&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 4
+vless://0ee37a27-ce91-03e9-8861-03a55aad1b40@109.248.239.208:443?flow=xtls-rprx-vision&security=reality&sni=mail.google.com&fp=firefox&pbk=gmlobgQrH81aq95COCkQwq-okFbOPxTFQkwx0_7ORVA&sid=df52bcc58115a930#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?security=reality&encryption=none&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&host=%2F%3FTelegram---mehrosaboran&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tradingview.com&sid=8f3c6e2a1b5d4f09#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd@82.24.145.46:443?encryption=none&type=tcp&security=reality&sni=e842det.lv1.hopnode.icu&pbk=7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw&sid=0b33dbeefa773325&fp=firefox#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
