@@ -1,11 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 96
-vless://cc311157-68b5-4571-b1d2-2b56f97ecf11@deb090x.msk4.hopnode.icu:443?encryption=none&type=xhttp&security=reality&sni=deb090x.msk4.hopnode.icu&pbk=j9MO484JONY2xHcUs_s7xZcp_NF0gLvEzurI-rSWPmQ&sid=7e7a22f9d35e7d51&fp=firefox&spx=/&path=/d0e14ca9e122&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://cd600c44-1030-4a83-aab0-39ce3504c22d@usa-tcp.h1.vpnprime.ru:443?encryption=none&fp=&pbk=TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE&security=reality&sid=8885adebb7620569&sni=794b2ft.us9.hopnode.icu&type=tcp#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20%7C%20TG%3A%20%40HardVpn_robot
-vless://cd600c44-1030-4a83-aab0-39ce3504c22d@usa-tcp.h1.vpnprime.ru:443?type=raw&security=reality&fp=firefox&pbk=TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE&sid=8885adebb7620569&sni=794b2ft.us9.hopnode.icu#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20%7C%20TG%3A%20%40HardVpn_robot
-vless://cd78f948-69a7-43e6-b1b3-fa09eba50d5d@83.243.86.189:443?fp=firefox&pbk=jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk&security=reality&sid=3d6eb45b18abfd6a&sni=www.tradingview.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 92
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.245:443?encryption=none&fp=firefox&pbk=kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI&security=reality&sid=8956c57cb4c4f8d2&sni=f0d7aft.nl13.h1clayd.click&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@193.148.253.75:443?&security=reality&pbk=kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI&sid=8956c57cb4c4f8d2&fp=chrome&sni=f0d7aft.nl13.h1clayd.click&type=tcp&headerType=none&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@193.148.253.75:443?encryption=none&fp=&pbk=kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI&security=reality&sid=8956c57cb4c4f8d2&sni=f0d7aft.nl13.h1clayd.click&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
