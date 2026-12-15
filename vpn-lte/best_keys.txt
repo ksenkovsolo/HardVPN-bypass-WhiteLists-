@@ -1,13 +1,10 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 9
+# Количество: 6
 vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?flow=xtls-rprx-vision&security=reality&sni=www.wildberries.ru&fp=firefox&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@6ccde8x.de18.safetunn.shop:443?encryption=none&type=xhttp&security=reality&sni=6ccde8x.de18.safetunn.shop&pbk=N94lTUxiw9rjP5lBoNR0DgCfMxJXK0ThyHVsFlGpgWc&sid=50792fae40dd4f37&fp=firefox&spx=%2F&path=%2F&mode=auto#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
+vless://804a5943-d73a-4961-aebc-aa73c8d6515c@196.196.204.171:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=f0d6a8t.fi11.hopnode.icu&fp=firefox&security=reality&pbk=pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs&sid=e4df9a46ae4246b7#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@109.66.98.109:443?security=reality&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&sni=71b840t.de40.hopnode.icu#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20%7C%20TG%3A%20%40HardVpn_robot
 vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?&security=reality&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&fp=firefox&packet-encoding=xudp&sni=71b840t.de40.hopnode.icu&type=tcp&headerType=none&host=71b840t.de40.hopnode.icu&path=%2F#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
 vless://c09ebee3-9f9d-4262-bb7b-81a1c9d508d9@cdn63.whitenw.net:444?type=grpc&security=tls&sni=brightdesk.videoclothing.xyz&fp=firefox&alpn=h2&serviceName=white14-grpc-test#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20TG%3A%20%40HardVpn_robot
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@162.35.101.177:443?encryption=none&security=reality&sni=0592efg.us8.h1clayd.click&fp=edge&pbk=cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk&sid=bd8f712209a9c283&type=grpc&authority=&serviceName=99f2107b03f8&mode=gun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@179.254.115.111:443?mode=gun&security=reality&encryption=none&pbk=cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk&fp=chrome&type=grpc&serviceName=99f2107b03f8&sni=0592efg.us8.h1clayd.click&sid=bd8f712209a9c283#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://d10a8884-45cf-0096-9673-60a2f293ca0a@31.76.6.160:8443?security=reality&sni=x5club.ru&fp=edge&pbk=7T9ZSCdUh4IUlx17R1Vbzk8kjiopA3j5mI7-inh6aQU&sid=187eea0acfb7f778#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://eb49d7c0-b97f-470a-86eb-323587467980@82.24.145.121:25336?encryption=none&type=grpc&security=reality&sni=cdn-us.floweb.club&pbk=thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0&sid=d5f229ca5b84385c&fp=firefox&serviceName=assets#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
