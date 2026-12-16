@@ -1,7 +1,10 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 3
+# Количество: 6
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.144:443?encryption=none&fp=edge&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&security=reality&sid=e1fe01eaac657173&sni=55661dt.nl9.hopnode.icu&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://703911ba-0247-474b-bd58-61a6a7ac1c4a@kazakhstan.letsconnectpoint.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kazakhstan.letsconnectpoint.com&pbk=v36yrZJ-5Zikx9eh_SXaoDS2GuobOA4_WLagBVO0vxk&sid=a9c3f7e2&fp=firefox&spx=/#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20%7C%20TG%3A%20%40HardVpn_robot
+vless://d7d724b5-17ce-4f3c-877d-dfbf0f07afa1@150.251.113.34:443?alpn=h3&flow=xtls-rprx-vision&fp=chrome&pbk=8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8&security=reality&sid=150a627d15154cf2&sni=www.cloudflare.com&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%2F1.1&encryption=none&fp=edge&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fpartner-ddg%2F&security=tls&sni=trx.tools&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@trx.tools:443?type=ws&security=tls&sni=trx.tools&fp=edge&alpn=http%2F1.1&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fpartner-ddg%2F#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@e3b2d8x.ch1.h1clayd.click:443?type=xhttp&security=reality&path=/958588e311e6&sni=e3b2d8x.ch1.h1clayd.click&fp=firefox&pbk=KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE&sid=c898929c408fec52#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
