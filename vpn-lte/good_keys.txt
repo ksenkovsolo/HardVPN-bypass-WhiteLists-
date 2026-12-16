@@ -1,10 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 6
+# Количество: 3
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206ZlowSkNvU05JemxhVmJQaTI3SnRYTVpjemJLbmFsSVZBbWtXcHZBbE1NVT06SUxReEd2d29jbk9Zb29TeFBXOW9OcjVyN3NISTZtN1MwMDVpeFBkR04vUT0@193.58.119.99:3023#%F0%9F%87%AE%F0%9F%87%B7%20Iran%20%7C%20TG%3A%20%40HardVpn_robot
-vless://38b50cca-a76a-482c-af4e-5c5a36ef0796@cedar.gaznw.my:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cedar.gaznw.my&pbk=oKG1EhkfIvBM6xLEk7ck51ZbjvUKDR22RNjTJR_7sTU&sid=46da9a2868751b85&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://3a01987c-3c82-410f-aee8-73a839456dfe@95.182.87.180:443?security=reality&encryption=none&pbk=WIglzuPsw6FmC--NB7eQ-KcSvYEFSF-y_iMn7WxYMWQ&headerType=none&fp=chrome&spx=/67ed07bcf330ea5&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=48f26c013f#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20TG%3A%20%40HardVpn_robot
-vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@45.144.53.235:443?security=reality&type=tcp&packetEncoding=xudp&sni=gmb.khinikadze.com&fp=firefox&flow=xtls-rprx-vision&pbk=myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@e3b2d8x.ch1.h1clayd.click:443?type=xhttp&security=reality&path=/958588e311e6&sni=e3b2d8x.ch1.h1clayd.click&fp=firefox&pbk=KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE&sid=c898929c408fec52#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot

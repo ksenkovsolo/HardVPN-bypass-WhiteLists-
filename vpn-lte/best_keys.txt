@@ -1,10 +1,4 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 6
-vless://38b50cca-a76a-482c-af4e-5c5a36ef0796@37.139.43.183:8443?flow=xtls-rprx-vision&security=reality&sni=cedar.gaznw.my&fp=qq&pbk=oKG1EhkfIvBM6xLEk7ck51ZbjvUKDR22RNjTJR_7sTU&sid=46da9a2868751b85#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://43deb886-de17-42a7-accb-986bd91014e1@82.24.145.177:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA&sid=ade1cf236f098397&sni=6a64d6t.pl1.hopnode.icu#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
-vless://44e5e892-643d-410e-ad89-5c0858e4a623@136.234.9.16:51976?encryption=none&type=grpc&security=reality&sni=67bc91g.de-p2.pebblynn.pics&pbk=75T6X5TK2Ma-SSzwr-6g52A931WiR4e1yqQU-mz3n3I&sid=bde681bfea10ee1a&fp=firefox&serviceName=720311e2f269#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://4c5e299c-0431-0002-ba46-a54dd287c998@plugintile.videostockmarket.org:443?encryption=none&type=ws&security=tls&sni=plugintile.videostockmarket.org&fp=firefox&path=%2Fmedia%2Fws%2F#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://50414e45-4c5f-5a45-5553-3491f38fc8f6@172.67.209.246:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F3491f38fc8f6%2Floc-0&host=rezblheru5ds.8cznx9eeukls.workers.dev&packetEncoding=xudp&sni=rezblheru5ds.8cznx9eeukls.workers.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://50414e45-4c5f-5a45-5553-548f3d923efa@92.53.189.245:443?&security=tls&fp=unsafe&sni=j8zyajexutxs.gdzliieyu01s.workers.dev&type=ws&headerType=none&host=j8zyajexutxs.gdzliieyu01s.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F548f3d923efa%2Floc-1#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 0
