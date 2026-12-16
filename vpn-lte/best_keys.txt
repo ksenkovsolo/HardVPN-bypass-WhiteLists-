@@ -1,12 +1,8 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 29
-trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 24
 trojan://bpb-trojan@russia.com:443?alpn=h3&fp=chrome&path=%2Ftr%3Fed%3D2560&security=tls&sni=kargar001.pages.dev&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&host=%2F%3Ftelegram--V2ray_confiig&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@37.228.117.66:443?flow=xtls-rprx-vision&security=reality&sni=city-notes.ru&pbk=ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE&sid=0ce2fa2646efd228&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@37.228.117.66:443?flow=xtls-rprx-vision&security=reality&sni=city-notes.ru&pbk=ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE&sid=0ce2fa2646efd228&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200@72.56.4.84:443?type=tcp&security=reality&sni=absolute-disaster.org&fp=chrome&pbk=Im1i3eUtm7uDxUOA0rNWef9bILxsBvK_ElfejZTpQW0&sid=&flow=xtls-rprx-vision#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabb&sni=dl.google.com&type=grpc&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://38b50cca-a76a-482c-af4e-5c5a36ef0796@37.139.43.183:8443?flow=xtls-rprx-vision&security=reality&sni=cedar.gaznw.my&fp=qq&pbk=oKG1EhkfIvBM6xLEk7ck51ZbjvUKDR22RNjTJR_7sTU&sid=46da9a2868751b85#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -18,7 +14,6 @@ vless://50414e45-4c5f-5a45-5553-548f3d923efa@92.53.189.245:443?&security=tls&fp=
 vless://adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6@64fcdag.nl28.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=Dkot74uZTbKvQ0_NcPHgdb8pq9j_RxigEMZUxeelDFY&sid=b562c58e1a4c8839&sni=64fcdag.nl28.hopnode.icu&mode=gun&serviceName=320cf91358c1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
 vless://b8cd379e-a275-4893-b6ee-4d45f8d36b9d@gm.omgcloud.ru:443?flow=xtls-rprx-vision&fp=chrome&pbk=itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI&security=reality&sni=gm.omgcloud.ru&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://b8cd379e-a275-4893-b6ee-4d45f8d36b9d@gm.omgcloud.ru:443?security=reality&flow=xtls-rprx-vision&pbk=itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI&fp=chrome&sni=gm.omgcloud.ru&type=tcp&headerType=none&host=gm.omgcloud.ru&path=/#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?&security=tls&fp=edge&alpn=http%2F1.1&sni=45.145.56.78&type=grpc&serviceName=&mode=gun#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://c93a0bb7-7afe-41b4-947f-2c3ed1a475b1@91.196.162.174:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=pl3.omgcloud.ru&pbk=PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM&fp=edge#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd@e842det.lv1.hopnode.icu:443?encryption=none&type=tcp&security=reality&sni=e842det.lv1.hopnode.icu&pbk=7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw&sid=0b33dbeefa773325&fp=chrome&spx=/#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ca6a0d30-d355-4c4b-9718-0007eb5f69ab@45.15.161.17:443?encryption=none&type=tcp&security=reality&sni=media.brightloom.net&pbk=BUp0ypKS1pNJ5cyAwNzsNhsiyhlXlUmBjZkeKWuHris&sid=6f9568debe1f1410&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
