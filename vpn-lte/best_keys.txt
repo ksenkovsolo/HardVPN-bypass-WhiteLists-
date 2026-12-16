@@ -1,11 +1,10 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 7
-vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?alpn=h3&flow=xtls-rprx-vision&fp=random&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&security=reality&sid=a3a578ab&sni=www.apple.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 6
+vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@37.228.117.66:443?flow=xtls-rprx-vision&security=reality&sni=city-notes.ru&pbk=ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE&sid=0ce2fa2646efd228&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://40299186-fbfe-468e-8be6-3693e8b6e174@r5wds.guardora.pro:10009?encryption=none&type=tcp&security=tls&sni=h2-2.please-ne-bante.site&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://453ef2b3-5348-4214-8aed-4d684635b1fc@ad70fbx.nl4.garnetvale.icu:443?type=xhttp&security=reality&fp=firefox&sni=ad70fbx.nl4.garnetvale.icu&pbk=_nAced6S7uyPz0sjigvwEmN7CsYvJMOsumtBnqldEC8&sid=eaf16e75feabc584&spx=%2F&path=%2Fc2ebbdd6f634&mode=auto#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
 vless://531f2275-df96-46a1-be70-e654f0ed402f@104.16.250.250:8443?security=tls&sni=worker3.hemip3575.workers.dev&type=ws&host=worker3.hemip3575.workers.dev&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://60c8efd2-7325-44d5-ad3d-fd1692e6f9af@6c8e40r.de-p2.hopnode.icu:443?encryption=none&type=xhttp&security=reality&sni=a92a58x.de-p2.pebblynn.pics&pbk=w-_9BIUSDxnHSLi07WJswQ9g9j-Bva5tZ-Zq0_aAqwc&sid=8806600ae868b118&fp=firefox&path=/4bf79c7064fa&mode=auto#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
-vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@trx.tools:443?type=ws&security=tls&sni=trx.tools&fp=edge&alpn=http%2F1.1&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fpartner-ddg%2F#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
