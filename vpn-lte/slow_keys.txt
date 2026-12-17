@@ -1,7 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 472
+# Количество: 473
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@52.30.25.48:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%7C%20TG%3A%20%40HardVpn_robot
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@176.126.192.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@176.126.194.27:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
@@ -307,6 +307,7 @@ vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?alpn=h3&flow=xtl
 vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?flow=xtls-rprx-vision&fp=edge&path=%2F&pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg&security=reality&sid=d5f348390b201e86&sni=www.cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?flow=xtls-rprx-vision&fp=random&host=www.cloudflare.com&pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg&security=reality&sid=d5f348390b201e86&sni=www.cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?security=reality&type=tcp&sni=www.cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d5f348390b201e86&pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://a3942a63-819f-4a68-bbbd-ffccedb0abd9@45.135.235.255:443?encryption=none&fp=firefox&host=worker3.wimat94374.workers.dev&path=/NxEvrDKOG7eWhZ20?ed=2560&security=tls&sni=worker3.wimat94374.workers.dev&type=ws#%F0%9F%87%A7%F0%9F%87%BF%20Belize%20%7C%20TG%3A%20%40HardVpn_robot
 vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@144.31.157.93:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=qqq.oxaeprivett.online&pbk=8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc&sid=fbcbe39a1765a63d&fp=randomized#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@144.31.157.93:8443?flow=xtls-rprx-vision&fp=chrome&pbk=8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc&security=reality&sid=fbcbe39a1765a63d&sni=qqq.oxaeprivett.online&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=pl2.omgcloud.ru&type=grpc&serviceName=&mode=gun#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
