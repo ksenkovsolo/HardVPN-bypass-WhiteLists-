@@ -1,7 +1,12 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 17
+# Количество: 22
+vless://ebdfaf99-41d8-4e48-8196-d54510ffb556@45.129.242.56:443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=firefox&pbk=YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY&security=reality&sid=abcdef&sni=www.cloudflare.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://ebdfaf99-41d8-4e48-8196-d54510ffb556@45.129.242.56:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY&security=reality&sid=abcdef&sni=www.cloudflare.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://ebdfaf99-41d8-4e48-8196-d54510ffb556@45.129.242.56:443?encryption=none&flow=xtls-rprx-vision&type=raw&headerType=none&security=reality&fp=chrome&pbk=YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY&sni=www.cloudflare.com&sid=abcdef#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
+vless://ecc0e60a-f2cc-4266-8353-b228df89730a@150.241.87.52:443?&security=reality&flow=xtls-rprx-vision&pbk=GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4&fp=qq&sni=pl.galacticworld.online&type=tcp&headerType=none&host=pl.galacticworld.online&path=%2F#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
+vless://ecc0e60a-f2cc-4266-8353-b228df89730a@pl.galacticworld.online:443?security=reality&type=tcp&packetEncoding=xudp&sni=pl.galacticworld.online&fp=chrome&flow=xtls-rprx-vision&pbk=GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://edb50d20-2d3e-4c1e-8a75-a17168a89aa5@145.223.68.58:443?alpn=h3&flow=xtls-rprx-vision&fp=chrome&pbk=qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg&security=reality&sid=a44ff7d2e80213c2&sni=www.cloudflare.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20TG%3A%20%40HardVpn_robot
 vless://eddc266f-3554-4a2a-b349-7d0d4e977e2f@82.24.145.177:443?flow=xtls-rprx-vision&fp=firefox&pbk=zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA&security=reality&sid=ade1cf236f098397&sni=6a64d6t.pl1.hopnode.icu&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
