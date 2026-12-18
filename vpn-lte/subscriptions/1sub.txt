@@ -2,6 +2,7 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://167d7768-2f0a-4f9d-86e0-81514362c189@185.18.250.2:443?&security=tls&fp=chrome&sni=worker3.biwir20896.workers.dev&type=ws&headerType=none&host=worker3.biwir20896.workers.dev&path=%2FLF5LdoZelHLG07nl#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -101,4 +102,3 @@ vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.125:443?encryption=none&s
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.144:443?encryption=none&fp=ios&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&security=reality&sid=e1fe01eaac657173&sni=55661dt.nl9.hopnode.icu&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.144:443?encryption=none&fp=safari&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&security=reality&sid=e1fe01eaac657173&sni=55661dt.nl9.hopnode.icu&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.144:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&fp=chrome&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
-vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl15.fenwould.pics:443?security=reality&encryption=none&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&headerType=none&fp=chrome&type=tcp&sni=55661dt.nl15.fenwould.pics&sid=e1fe01eaac657173#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20TG%3A%20%40HardVpn_robot

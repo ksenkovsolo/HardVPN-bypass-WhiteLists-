@@ -1,7 +1,9 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 42
+# Количество: 44
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@185.223.57.113:443?security=reality&encryption=none&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&host=db66aft.ch1.h1clayd.click/?&headerType=none&fp=chrome&type=tcp&sni=db66aft.ch1.h1clayd.click&sid=8e80a263986b5eac#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@185.223.57.113:443?security=reality&encryption=none&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&host=db66aft.ch1.h1clayd.click/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&sni=db66aft.ch1.h1clayd.click&sid=8e80a263986b5eac#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@e3b2d8x.ch1.h1clayd.click:443?security=reality&sni=e3b2d8x.ch1.h1clayd.click&fp=firefox&pbk=KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE&sid=c898929c408fec52&type=xhttp&path=/958588e311e6&host=e3b2d8x.ch1.h1clayd.click&mode=auto&packetEncoding=xudp&encryption=none#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
 vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@e3b2d8x.ch1.h1clayd.click:443?type=xhttp&security=reality&path=/958588e311e6&sni=e3b2d8x.ch1.h1clayd.click&fp=firefox&pbk=KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE&sid=c898929c408fec52#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
 vless://e4cadc49-d18e-4fb7-847f-700d79faf27e@ec51edt.de12.velloran.shop:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ec51edt.de12.velloran.shop&fp=firefox&pbk=_T0JshWKPS3ZunlofKC64Vi_QkdN5tvq00q_rFhxAXM&sid=ffc29a8801083c28#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20TG%3A%20%40HardVpn_robot
