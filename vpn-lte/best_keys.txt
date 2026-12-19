@@ -1,7 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 18
+# Количество: 16
 vless://0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b@kclx.eu.org:443?type=ws&security=tls&path=/154.16.10.34-8080&sni=kclx.eu.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://0575005f-0ba9-4d6d-85e0-4a6a8cbafc1b@kclx.eu.org:443?type=ws&security=tls&path=/154.16.10.34-8080&sni=kclx.eu.org&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://08038e90-7fe9-49c9-bbdc-b7044d6bd348@104.16.106.32:443?host=worker3.notoj58234.workers.dev&path=%2Ffp%3Dfirefox&security=tls&sni=worker3.notoj58234.workers.dev&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
@@ -10,9 +10,7 @@ vless://08038e90-7fe9-49c9-bbdc-b7044d6bd348@154.197.64.252:443?security=tls&typ
 vless://17213fe7-767f-40ad-8012-71721994ecd3@5.178.85.33:443?encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=vk.mensnewspaper.ru&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&alpn=h3&fp=chrome&security=reality&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&sid=a3a578ab#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?alpn=h3&flow=xtls-rprx-vision&fp=random&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&security=reality&sid=a3a578ab&sni=www.apple.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://2b181a3a-c001-4145-845a-5d43a43837d5@8.35.211.188:8443?&security=tls&fp=chrome&sni=vpn-1fj.pages.dev&type=ws&headerType=none&host=vpn-1fj.pages.dev&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://6a251a93-8eee-43b5-92ed-ecadedcfd0a8@213.165.39.134:443?flow=xtls-rprx-vision&pbk=Gtz3xOdQdWSocdx4NNie6s-bsa9VDiG6thqanJ4h31s&security=reality&sid=6f3332a09b0ab6d1&sni=platform-api.max.ru&type=raw&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
-vless://af3631e1-b5ca-430c-8d1c-bf6ea25041f4@185.18.250.2:443?&security=tls&fp=chrome&sni=worker3.fotatoc62553.workers.dev&type=ws&headerType=none&host=worker3.fotatoc62553.workers.dev&path=%2FZSwEHuFy9lC7zgDp#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20TG%3A%20%40HardVpn_robot
+vless://64c05afc-ce81-4ba0-b697-afa04da1427e@195.72.166.251:443?&security=reality&flow=xtls-rprx-vision&pbk=RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk&sid=25349b36802f&fp=firefox&sni=www.lloydsbankinggroup.com&type=tcp&headerType=none&host=www.lloydsbankinggroup.com&path=%2F#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20TG%3A%20%40HardVpn_robot
 vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.248.3:443?flow=xtls-rprx-vision&security=reality&sni=no1.nfnpx.online&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&sid=80658c8c412c90a1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://bc91db10-1fa1-4af2-8210-19f289214eb1@5.35.44.167:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&sid=76fcb5564b425e62&sni=nl6.nfnpx.online#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://e839e9ec-3c06-5c17-80da-778be5299867@136.234.21.170:31966?encryption=none&type=xhttp&security=reality&sni=6891e2x.de26.hopnode.icu&pbk=NQftuZIhcIqhM3QEPY4ksWc00X2DJ0prVmm6uhu-a04&sid=36e91de6724a3911&fp=firefox&spx=/&path=/24915f1623c8&host=6891e2x.de26.hopnode.icu&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
