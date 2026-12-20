@@ -1,7 +1,13 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 3
+# Количество: 9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.20.18:19999#%F0%9F%87%B2%F0%9F%87%BD%20Mexico%20%7C%20TG%3A%20%40HardVpn_robot
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.86.48.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://385be406-5896-48fc-ad87-9db8da9a0e71@79.174.92.101:443?type=xhttp&security=tls&fp=firefox&sni=wh.ducksapi.com&path=/stream&host=wh.ducksapi.com&mode=stream-one#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://385be406-5896-48fc-ad87-9db8da9a0e71@79.174.92.101:443?type=xhttp&security=tls&sni=wh.ducksapi.com&path=%2Fstream&host=wh.ducksapi.com&mode=stream-one&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://385be406-5896-48fc-ad87-9db8da9a0e71@79.174.92.101:443?type=xhttp&security=tls&sni=wh.ducksapi.com&path=%2Fstream&host=wh.ducksapi.com&mode=stream-one&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.129.104:443?flow=xtls-rprx-vision&security=reality&sni=erast-gold.ru&fp=firefox&pbk=3ShDk3Yz-RAAJ3XxyS3OTKFb2HPMIL5VQAIk8VHl6zI&sid=a04f1b8f7b18d3cb#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.61.204:443?flow=xtls-rprx-vision&security=reality&sni=erast-gold.ru&fp=firefox&pbk=3ShDk3Yz-RAAJ3XxyS3OTKFb2HPMIL5VQAIk8VHl6zI&sid=a04f1b8f7b18d3cb#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vmess://eyJhZGQiOiJvbnl4dnBuLmN2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjgyMDRkYTgxLTEzMGQtNDIzNi04ODFhLTVjOTlkNDRhNDFlMyIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiODAiLCJwcyI6IvCfh6zwn4enIFVuaXRlZCBLaW5nZG9tIHwgVEc6IEBIYXJkVnBuX3JvYm90Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ
 vmess://eyJhZGQiOiJvbnl4dnBuLmN2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImlkIjoiODIwNGRhODEtMTMwZC00MjM2LTg4MWEtNWM5OWQ0NGE0MWUzIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiLwn4es8J-HpyBVbml0ZWQgS2luZ2RvbSB8IFRHOiBASGFyZFZwbl9yb2JvdCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
