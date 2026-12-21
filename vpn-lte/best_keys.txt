@@ -1,6 +1,12 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 2
-vless://9e5ca0ff-2d8d-139b-9e4f-c3a82231cfc2@144.31.7.224:443?security=reality&flow=xtls-rprx-vision&fp=edge&pbk=R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg&sid=4ea7e74904da4c0f&sni=fin5.starmy.store#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 8
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6a0s0aVRCRjlTVUR0dmNtMEhFbmVvdEJxQWZGMzh3ajZRUjFKZG9qKzR5OD0=@63.33.189.80:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%7C%20TG%3A%20%40HardVpn_robot
+vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@bda232g.us11.lindqvist.icu:443?type=grpc&security=reality&serviceName=10c4f86a76ae&sni=bda232g.us11.lindqvist.icu&fp=firefox&pbk=IEaCdxDirFdXWjwxU5OsJOzrwnl3HhXy8TLdBNHVgAE&sid=4ea103ddcf461fd2&spx=%2F&encryption=none#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20TG%3A%20%40HardVpn_robot
+vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@e28f6at.de7.corvelin.icu:443?type=raw&security=reality&sni=e28f6at.de7.corvelin.icu&fp=firefox&pbk=H4OsixfFtTqjDSt5JojAFStSpKGP01og1_dod2RUrHI&sid=8d7f360da61351f5&spx=%2F#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
+vless://bc91db10-1fa1-4af2-8210-19f289214eb1@5.35.44.167:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&sid=76fcb5564b425e62&sni=nl6.nfnpx.online#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?encryption=none&fp=firefox&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&security=reality&sid=361d0dd59c70516f&sni=5d0319t.nl7.h1clayd.click&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.232:443?mode=gun&security=reality&encryption=none&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&fp=chrome&type=grpc&serviceName=5b79e8a94241&sni=15b171g.nl7.h1clayd.click&sid=50a749f0eccb628c#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.240:443?security=reality&sni=15b171g.nl7.h1clayd.click&fp=firefox&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&sid=50a749f0eccb628c&type=grpc&serviceName=5b79e8a94241&mode=gun#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.240:443?type=grpc&security=reality&fp=chrome&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&sid=50a749f0eccb628c&sni=15b171g.nl7.h1clayd.click&mode=gun&serviceName=5b79e8a94241#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
