@@ -2,6 +2,7 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://43948542-5c01-4fc3-bf42-e339e9ca3fbe@2.27.27.33:443?mode=auto&path=/??ed&security=reality&encryption=none&pbk=B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E&host=pimg.mycdn.me&type=xhttp&sni=pimg.mycdn.me#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20TG%3A%20%40HardVpn_robot
 vless://45e66283-51ea-4184-8104-bef27b73b989@82.24.145.119:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI&sid=0fce982486ad9e62&sni=8cc3e3t.us14.garnetvale.icu#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
 vless://45e66283-51ea-4184-8104-bef27b73b989@82.24.145.119:443?type=grpc&security=reality&fp=firefox&pbk=S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs&sid=28b99a1914c6d218&sni=a67a39g.us14.garnetvale.icu&mode=gun&serviceName=27275890f08a#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TG%3A%20%40HardVpn_robot
 vless://45e66283-51ea-4184-8104-bef27b73b989@84.75.64.108:443?flow=xtls-rprx-vision&security=reality&sni=bcd707t.es21.hopnode.icu&fp=firefox&pbk=WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY&sid=44c5c40fa91e2b97#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
@@ -101,4 +102,3 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@23.162.152.26:8443?security=reality
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@46.105.222.153:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=adfstat.yandex.ru&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20TG%3A%20%40HardVpn_robot
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@46.105.222.153:8443?security=reality&type=tcp&sni=adfstat.yandex.ru&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20TG%3A%20%40HardVpn_robot
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@57.129.76.106:8443?security=reality&type=tcp&sni=adfstat.yandex.ru&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@57.129.76.107:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=adfstat.yandex.ru&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
