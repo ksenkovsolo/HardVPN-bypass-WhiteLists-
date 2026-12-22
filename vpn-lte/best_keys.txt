@@ -1,7 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 28
+# Количество: 27
 vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?security=reality&encryption=none&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://05b8bddf-ff28-4504-b12a-33df21f52319@germanyhetz.onlineblog.ir:443?encryption=none&security=tls&sni=germanyhetz.onlineblog.ir&fp=chrome&type=httpupgrade&host=germanyhetz.onlineblog.ir&packetEncoding=xudp#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
 vless://08c66d85-3958-48f7-9292-b09585e21774@155.94.135.176:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.blokker.nl&security=reality&pbk=tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4&sid=99b8d353e73e0b27#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
@@ -12,7 +12,6 @@ vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@0ab0aax.nl22.marrowby.pics:443?type
 vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@82.24.154.57:443?encryption=none&type=xhttp&security=reality&sni=cc3f27x.nl28.kettlemoor.icu&pbk=GKJzd9OAm0NuKvA7WpxmYu5uBrcyKV3wxH31xPtcziY&sid=362fd7ac604d67ce&fp=firefox&path=/c063e687f777&host=cc3f27x.nl28.kettlemoor.icu&mode=auto#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20TG%3A%20%40HardVpn_robot
 vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@cc3f27x.nl28.kettlemoor.icu:443?type=xhttp&security=reality&fp=firefox&pbk=GKJzd9OAm0NuKvA7WpxmYu5uBrcyKV3wxH31xPtcziY&sid=362fd7ac604d67ce&sni=cc3f27x.nl28.kettlemoor.icu&path=/c063e687f777&host=cc3f27x.nl28.kettlemoor.icu&mode=auto#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20TG%3A%20%40HardVpn_robot
 vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@d8cda7t.nl28.kettlemoor.icu:443?type=raw&security=reality&fp=firefox&pbk=LYtYc3SHjxxafaKV9xJ6jWQPdOznGuBMHhtiMFv0USU&sid=819e275b86f9292d&sni=d8cda7t.nl28.kettlemoor.icu#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%7C%20TG%3A%20%40HardVpn_robot
-vless://Fluffy_VPN-zKZUa4Ie@147.45.108.45:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=absolute-disaster.org&fp=firefox&pbk=IuzAWh6UM62Txrnh_No9y5n6wmZecyR1ki8z5xor-0g&spx=%2F&type=tcp&headerType=none#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://Fluffy_VPN-zKZUa4Ie@147.45.108.45:443?flow=xtls-rprx-vision&fp=chrome&pbk=IuzAWh6UM62Txrnh_No9y5n6wmZecyR1ki8z5xor-0g&security=reality&sni=absolute-disaster.org&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg&sid=d5f348390b201e86&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
 vless://b6f2f614-c456-489d-9560-c58f0e2c07cb@178.156.195.20:443?&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=static.243.48.222.5.clients.your-server.de&type=tcp&headerType=none&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
