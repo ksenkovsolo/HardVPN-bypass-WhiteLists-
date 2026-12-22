@@ -1,11 +1,4 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 7
-vless://109fe686-024c-48cf-8f74-6a8e938a0464@91.107.169.55:443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=24c-48cf-8-de-d.vitaminp.ir&type=tcp&headerType=none&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
-vless://1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200@147.45.108.45:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=IuzAWh6UM62Txrnh_No9y5n6wmZecyR1ki8z5xor-0g&security=reality&sni=absolute-disaster.org&type=raw&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://35484903-0498-47d5-ac77-696b84e06754@185.206.250.201:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=tay81Q8kUjAVwjBOzSlUgsoOiFrQTLfcmNFOn46d9xY&sid=da4d87fa&sni=lxbx.noodiexzhhfbd.zip#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://35484903-0498-47d5-ac77-696b84e06754@185.206.250.231:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=WoE3XJaBcy9XfohQIQ01nXn2x2RX026r7uV7OcuYqEc&sid=da4d87fa&sni=9089hh66.hrrfkskllao.click#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://da10a42f-8749-4333-a115-ad495cb97660@94.228.175.24:443?flow=xtls-rprx-vision&security=reality&sni=ux5gvdg31.cachefront.site&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://da10a42f-8749-4333-a115-ad495cb97660@94.228.175.24:443?flow=xtls-rprx-vision&security=reality&sni=ux5gvdg31.cachefront.site&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://da10a42f-8749-4333-a115-ad495cb97660@94.228.175.24:443?flow=xtls-rprx-vision&security=reality&sni=ux5gvdg31.cachefront.site&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 0
