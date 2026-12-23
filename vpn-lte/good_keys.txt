@@ -1,7 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 11
+# Количество: 12
 vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443/?type=ws&encryption=none&flow=&host=cdn.dobrotogether.fun&path=%2Fsession-ws&security=tls&sni=cdn.dobrotogether.fun&alpn=http%2F1.1&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443/?type=ws&encryption=none&flow=&host=cdn.playremote.stream&path=%2Fsession-ws&security=tls&sni=cdn.playremote.stream&alpn=http%2F1.1&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200@201.51.11.65:443?security=reality&encryption=none&pbk=GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=absolute-disaster.org#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -10,6 +10,7 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.212:8443?flow=xtls-rprx-
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.87:8443?flow=xtls-rprx-vision&security=reality&sni=adfstat.yandex.ru&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20TG%3A%20%40HardVpn_robot
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@57.129.76.107:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=adfstat.yandex.ru&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TG%3A%20%40HardVpn_robot
 vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?security=tls&sni=pl2.omgcloud.ru&type=grpc#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
+vless://78e25a31-0697-45e6-b617-c75c0f739162@45.130.42.227:443?security=reality&sni=gta6streams.online&pbk=J8WKDVkTqNxKRXnXHSqUcTFXdM16lYqp1oRuzge96yQ&sid=fdb93de741be710e&type=xhttp&host=gta6streams.online&path=%2F6ceb7a618276%2Fb3217081&mode=auto&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://Fluffy_VPN-zKZUa4Ie@201.51.11.65:443?&security=reality&flow=xtls-rprx-vision&pbk=GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8&fp=firefox&sni=absolute-disaster.org&type=tcp&headerType=none&host=absolute-disaster.org&path=%2F#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://b0dee0ec-b88d-4355-95cd-a7a799062209@64.188.76.124:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fi.galkago.online&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0&fp=qq#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://d96d4e3a-a2ff-4f63-979e-632b79d16fcb@157.22.192.234:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.lamoda.ru&pbk=0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg&sid=14b06766e0c1d3b2&type=tcp&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot

@@ -1,7 +1,16 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 3
+# Количество: 12
 vless://1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200@201.51.11.65:443?flow=xtls-rprx-vision&headerType=none&host=absolute-disaster.org&path=%2F&pbk=GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8&security=reality&sni=absolute-disaster.org&type=tcp&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://9f0360db-7678-49f1-9a99-defdcf6f9433@103.24.207.19:443?flow=xtls-rprx-vision&security=tls&sni=stream.mediavitrina.com&alpn=h2%2Chttp%2F1.1&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://9f0360db-7678-49f1-9a99-defdcf6f9433@103.24.207.19:443?flow=xtls-rprx-vision&security=tls&sni=stream.mediavitrina.com&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://9f0360db-7678-49f1-9a99-defdcf6f9433@103.24.207.19:443?flow=xtls-rprx-vision&security=tls&sni=stream.mediavitrina.com&alpn=h2%2Chttp%2F1.1&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://9f0360db-7678-49f1-9a99-defdcf6f9433@103.24.207.19:443?flow=xtls-rprx-vision&security=tls&sni=stream.mediavitrina.com&alpn=h2%2Chttp%2F1.1&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://Fluffy_VPN-zKZUa4Ie@201.51.11.65:443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=firefox&pbk=GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8&security=reality&sni=absolute-disaster.org&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://Fluffy_VPN-zKZUa4Ie@201.51.11.65:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=absolute-disaster.org&pbk=GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@88.216.130.164:443?flow=xtls-rprx-vision&security=reality&sni=se.bvps.cloud&fp=firefox&pbk=zHH1C7H5-EM31UUzYSN5DjlZb_UyZC_Q7Y8HJYaPPAA&sid=936ad79fe3e2d65a#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
+vless://b0dee0ec-b88d-4355-95cd-a7a799062209@5.35.95.39:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=buy.nimbara.space&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://b0dee0ec-b88d-4355-95cd-a7a799062209@5.35.95.39:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=buy.nimbara.space&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://b0dee0ec-b88d-4355-95cd-a7a799062209@5.35.95.39:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=buy.nimbara.space&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
+vless://b0dee0ec-b88d-4355-95cd-a7a799062209@5.35.95.39:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=buy.nimbara.space&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
