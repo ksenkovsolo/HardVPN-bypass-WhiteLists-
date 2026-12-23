@@ -2,6 +2,7 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 100
+vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?security=tls&sni=pl2.omgcloud.ru&type=grpc#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://78e25a31-0697-45e6-b617-c75c0f739162@45.130.42.227:443?security=reality&sni=gta6streams.online&pbk=J8WKDVkTqNxKRXnXHSqUcTFXdM16lYqp1oRuzge96yQ&sid=fdb93de741be710e&type=xhttp&host=gta6streams.online&path=%2F6ceb7a618276%2Fb3217081&mode=auto&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://78e25a31-0697-45e6-b617-c75c0f739162@45.130.42.227:443?security=reality&sni=gta6streams.online&pbk=J8WKDVkTqNxKRXnXHSqUcTFXdM16lYqp1oRuzge96yQ&sid=fdb93de741be710e&type=xhttp&host=gta6streams.online&path=%2F6ceb7a618276%2Fb3217081&mode=auto&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://78e25a31-0697-45e6-b617-c75c0f739162@45.130.42.227:443?security=reality&sni=gta6streams.online&pbk=J8WKDVkTqNxKRXnXHSqUcTFXdM16lYqp1oRuzge96yQ&sid=fdb93de741be710e&type=xhttp&host=gta6streams.online&path=%2F6ceb7a618276%2Fb3217081&mode=auto&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
@@ -101,4 +102,3 @@ vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@88.216.130.171:443?flow=xtls-rprx-v
 vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@se.bvps.cloud:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=se.bvps.cloud&pbk=zHH1C7H5-EM31UUzYSN5DjlZb_UyZC_Q7Y8HJYaPPAA&sid=936ad79fe3e2d65a&fp=chrome&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
 vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@se.bvps.cloud:443?security=reality&encryption=none&pbk=zHH1C7H5-EM31UUzYSN5DjlZb_UyZC_Q7Y8HJYaPPAA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=se.bvps.cloud&sid=936ad79fe3e2d65a#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
 vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@se.bvps.cloud:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=zHH1C7H5-EM31UUzYSN5DjlZb_UyZC_Q7Y8HJYaPPAA&sid=936ad79fe3e2d65a&sni=se.bvps.cloud#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
-vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@se.bvps.cloud:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=zHH1C7H5-EM31UUzYSN5DjlZb_UyZC_Q7Y8HJYaPPAA&sid=936ad79fe3e2d65a&sni=se.bvps.cloud#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
