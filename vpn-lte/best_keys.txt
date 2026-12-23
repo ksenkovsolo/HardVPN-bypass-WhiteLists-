@@ -1,9 +1,7 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 11
-vless://Fluffy_VPN-zKZUa4Ie@147.45.108.45:443?&security=reality&flow=xtls-rprx-vision&pbk=IuzAWh6UM62Txrnh_No9y5n6wmZecyR1ki8z5xor-0g&fp=firefox&sni=absolute-disaster.org&type=tcp&headerType=none&host=absolute-disaster.org&path=%2F#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
-vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@88.216.193.204:443?security=reality&type=tcp&packetEncoding=xudp&sni=jp.bvps.cloud&fp=firefox&flow=xtls-rprx-vision&sid=cb8f5700dbc2f15f&pbk=aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 9
 vless://cb89fb81-3038-407d-b0f1-8ec3840dc489@api.sakhalin.fyi:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=api.sakhalin.fyi&pbk=13nLTYkdBEFR-A4CfK2beOx-5LKEsXh1QHPq8Kt52BQ&sid=7271129440ade8fa&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
 vless://cb89fb81-3038-407d-b0f1-8ec3840dc489@api.stride.surf:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=api.stride.surf&pbk=7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc&sid=d0dc65ab94f5e69b&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
 vless://cb89fb81-3038-407d-b0f1-8ec3840dc489@api.stride.surf:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=api.stride.surf&pbk=7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc&sid=d0dc65ab94f5e69b&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot
