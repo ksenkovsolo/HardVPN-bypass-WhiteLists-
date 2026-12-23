@@ -1,6 +1,10 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 2
+# Количество: 6
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.175:8443?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=adfstat.yandex.ru&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20TG%3A%20%40HardVpn_robot
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.184:8443?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=adfstat.yandex.ru&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20TG%3A%20%40HardVpn_robot
+vless://8895be79-9817-4011-b81a-14a35a3d328e@104.19.250.20:443?security=tls&type=ws&path=%2F&host=wallweb-boi.pages.dev&packetEncoding=xudp&sni=wallweb-boi.pages.dev&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@b555a3t.de17.dunmore.icu:443?encryption=none&security=reality&sni=b555a3t.de17.dunmore.icu&fp=firefox&pbk=IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA&sid=d27691e9594ce748&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
+vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@d2bd69g.de7.corvelin.icu:443?pbk=UqxMdZ05_ZNjzjI9pv2x1PChwpeYBAAU71uaOm4BZAo&security=reality&serviceName=c6169bcbcff1&sid=6e8f5bdb8a02461f&sni=d2bd69g.de7.corvelin.icu&spx=%2F&type=grpc#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
+vless://e818a20d-9bcd-4744-9061-ca51b9c8aeea@fool.com:443?host=wallweb-4ez.pages.dev&path=%2F&security=tls&sni=wallweb-4ez.pages.dev&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
