@@ -1,6 +1,5 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 2
-vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&type=tcp&headerType=none&path=%2F%E2%94%AC%C2%BCe%3DTelegram---%40Raiv2mmr---Telegram---%40Raiv2mmr---Telegram---%40Raiv2mmr---Telegram---%40Raiv2mmr---Telegram---%40Raiv2mmr---Telegram---%40Raiv2mmr---Telegram---%40Raiv2mmr---Telegram---%40Raiv2mmr---Telegram---%40Raiv2mmr---#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TG%3A%20%40HardVpn_robot
-vless://556e2606-da67-46eb-9eef-d484a71b46bd@144.31.172.78:2053?type=xhttp&security=tls&fp=chrome&sni=179.254.130.147&path=/assets/stream-7e92c4/&host=stream.grandcdn.com&mode=auto#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 1
+vless://5a193882-3672-41cc-aef9-bb69bf6fa353@82.24.154.174:443?security=reality&sni=e62810g.de37.kettlemoor.icu&fp=firefox&pbk=G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0&sid=f630e6cd677c0acc&type=grpc&serviceName=f96e79dee0d2#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
