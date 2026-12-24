@@ -1,7 +1,6 @@
 # profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ BY @HARDVPN_ROBOT
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
-# Количество: 3
-vless://45e66283-51ea-4184-8104-bef27b73b989@185.223.57.104:443?flow=xtls-rprx-vision&security=reality&sni=9a7c6ct.msk5.hopnode.icu&fp=random&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&sid=2c88f347d4db6b6c#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20TG%3A%20%40HardVpn_robot
+# Количество: 2
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@138.199.55.236:8443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=adfstat.yandex.ru&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20TG%3A%20%40HardVpn_robot
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.231.7:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%B2%F0%9F%87%BD%20Mexico%20%7C%20TG%3A%20%40HardVpn_robot
