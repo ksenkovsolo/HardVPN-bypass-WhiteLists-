@@ -2,4 +2,4 @@
 # profile-update-interval: 2
 #announce: Более хорошие подписки в TG: @hardvpn_robot
 # Количество: 1
-vless://5a193882-3672-41cc-aef9-bb69bf6fa353@82.24.154.174:443?security=reality&sni=e62810g.de37.kettlemoor.icu&fp=firefox&pbk=G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0&sid=f630e6cd677c0acc&type=grpc&serviceName=f96e79dee0d2#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
+vless://5a193882-3672-41cc-aef9-bb69bf6fa353@e62810g.de37.kettlemoor.icu:443?security=reality&encryption=none&sni=e62810g.de37.kettlemoor.icu&fp=firefox&pbk=G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0&sid=f630e6cd677c0acc&spx=%2F&type=grpc&serviceName=f96e79dee0d2#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20TG%3A%20%40HardVpn_robot
